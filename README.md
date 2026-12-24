@@ -212,6 +212,12 @@ La suite verifica, entre otras cosas: cálculo haversine y límites de 15 km, re
 
 El código fuente se distribuye bajo la [Licencia MIT](LICENSE) © 2026 Genaro Aurelio Antonio Pacheco. Esa licencia no cubre los datos: son información pública de la Comisión Reguladora de Energía (CRE); consulta [Fuente de datos y aviso legal](#fuente-de-datos-y-aviso-legal).
 
+## Uso y atribución
+
+Puedes usar este código bajo la licencia MIT, también en proyectos comerciales. La condición es conservar el aviso de copyright y el texto de la licencia. Si te sirve, se agradece una mención con enlace a [este repositorio](https://github.com/Gaap72/gasolina-mx).
+
+Los archivos llevan un encabezado de autoría y un identificador de origen (`gaap72-fp-df4968c30e`) que solo sirve para reconocer copias: es texto fijo y no recopila ni envía datos. Más en [NOTICE](NOTICE) y [CITATION.cff](CITATION.cff).
+
 ---
 
 ## English
@@ -285,3 +291,9 @@ python -m ruff check .
 The offline test suite covers haversine accuracy, city boundaries, retry/validation logic, BOM/gzip streaming, discard accounting (`0.01` and `89.89`), exact percentiles, idempotent SQLite and CSV updates, station names never being published, single-day and multi-day dashboards, complete translations, rejection of insufficient data, and CLI execution.
 
 Source code licensed under the [MIT License](LICENSE) © 2026 Genaro Aurelio Antonio Pacheco; the license does not cover the data.
+
+### Use and attribution
+
+You may use this code under the MIT License, including in commercial projects, as long as you keep the copyright notice and the license text. If you find it useful, a mention linking to [this repository](https://github.com/Gaap72/gasolina-mx) is appreciated.
+
+Files carry an authorship header and an origin identifier (`gaap72-fp-df4968c30e`) whose only purpose is to recognize copies: it is fixed text and neither collects nor sends data. See [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff).

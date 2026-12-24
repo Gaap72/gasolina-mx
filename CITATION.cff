@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo así. / If you use this software, please cite it as below."
+type: software
+title: gasolina-mx
+authors:
+  - given-names: Genaro Aurelio
+    family-names: Antonio Pacheco
+    alias: Gaap72
+repository-code: "https://github.com/Gaap72/gasolina-mx"
+license: MIT

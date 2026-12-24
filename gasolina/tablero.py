@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+# SPDX-License-Identifier: MIT
+# https://github.com/Gaap72/gasolina-mx · gaap72-fp-df4968c30e
 """Generador de tablero estático autocontenido (HTML, JSON y CSV) para GitHub Pages."""
 
 from __future__ import annotations
@@ -779,6 +782,8 @@ def renderizar_html(
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <meta name="author" content="Genaro Aurelio Antonio Pacheco (Gaap72)">
+  <meta name="huella" content="gaap72-fp-df4968c30e">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9B%BD%3C/text%3E%3C/svg%3E">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gasolina MX — Precios de combustibles en México</title>
@@ -1098,6 +1103,15 @@ def renderizar_html(
     }}
     .descargas {{ display: flex; gap: 0.75rem; flex-wrap: wrap; }}
     .texto-vacio {{ text-align: center; color: var(--muted); padding: 1rem; }}
+    .credito-autor {{
+      margin: 0;
+      font-size: 0.85rem;
+      text-align: center;
+    }}
+
+    .credito-autor a {{
+      color: inherit;
+    }}
   </style>
 </head>
 <body>
@@ -1251,6 +1265,7 @@ def renderizar_html(
         <a href="resumen.json" download data-i18n="descargar_json">Descargar resumen.json</a>
         <a href="historico.csv" download data-i18n="descargar_csv">Descargar historico.csv</a>
       </div>
+      <p class="credito-autor"><a href="https://github.com/Gaap72/gasolina-mx">gasolina-mx</a> · © 2026 <a href="https://github.com/Gaap72">Gaap72</a></p>
     </footer>
   </div>
 
@@ -1610,6 +1625,7 @@ def renderizar_html(
       }}
     }})();
   </script>
+<script>console.info('gasolina-mx · © 2026 Gaap72 · https://github.com/Gaap72/gasolina-mx · gaap72-fp-df4968c30e');</script>
 </body>
 </html>
 """

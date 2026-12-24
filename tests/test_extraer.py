@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+# SPDX-License-Identifier: MIT
+# https://github.com/Gaap72/gasolina-mx · gaap72-fp-df4968c30e
 """Pruebas de extracción sin red (simulando urllib y validaciones de XML)."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+# SPDX-License-Identifier: MIT
+# https://github.com/Gaap72/gasolina-mx · gaap72-fp-df4968c30e
 """Pruebas de carga idempotente en SQLite e histórico compacto en CSV."""
 
 from __future__ import annotations
