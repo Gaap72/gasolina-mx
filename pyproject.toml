@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gasolina-mx"
+version = "0.1.0"
+description = "Pipeline ETL diario con datos abiertos de la CRE para monitorear precios de gasolina en México."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [
+    { name = "Genaro Aurelio Antonio Pacheco" },
+]
+keywords = ["etl", "mexico", "gasolina", "cre", "datos-abiertos", "sqlite", "github-pages"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.8",
+]
+
+[project.scripts]
+gasolina = "gasolina.cli:main"
+
+[project.urls]
+Homepage = "https://gaap72.github.io/gasolina-mx/"
+Repository = "https://github.com/Gaap72/gasolina-mx"
+Issues = "https://github.com/Gaap72/gasolina-mx/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gasolina*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B", "SIM"]
+ignore = ["E501"]

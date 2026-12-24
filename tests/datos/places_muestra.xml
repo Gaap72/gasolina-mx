@@ -1,0 +1,2403 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<places>
+  <place place_id="8752">
+    <name>ENERKOM CONSULTORIA EN ADMINISTRACION, S.A. DE C.V.</name>
+    <cre_id>PL/8087/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.57648</x>
+      <y>21.02174</y>
+    </location>
+  </place>
+  <place place_id="6476">
+    <name>COMBUSTIBLES DE YUCATÁN S.A. DE C.V.</name>
+    <cre_id>PL/4015/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.62628</x>
+      <y>20.96612</y>
+    </location>
+  </place>
+  <place place_id="10028">
+    <name>SERVICIOS LOGISTICOS DE ORIENTE S.A. DE C.V.</name>
+    <cre_id>PL/9064/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.57355</x>
+      <y>20.94555</y>
+    </location>
+  </place>
+  <place place_id="24779">
+    <name>SAN ANTONIO TEKAX, SA DE CV</name>
+    <cre_id>PL/21554/EXP/ES/2018</cre_id>
+    <location>
+      <x>-89.71387</x>
+      <y>20.98767</y>
+    </location>
+  </place>
+  <place place_id="5288">
+    <name>AUTOSERVICIO YÚCATAN S.A. DE C.V.</name>
+    <cre_id>PL/5923/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.62384</x>
+      <y>20.99694</y>
+    </location>
+  </place>
+  <place place_id="5681">
+    <name>ESTACIÓN MUESTRA 01, S.A. DE C.V.</name>
+    <cre_id>PL/5416/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.61236</x>
+      <y>20.98188</y>
+    </location>
+  </place>
+  <place place_id="15715">
+    <name>SERVICIOS ECOLÓGICOS DE KANASÍN S.A. DE C.V.</name>
+    <cre_id>PL/13138/EXP/ES/2016</cre_id>
+    <location>
+      <x>-89.58138</x>
+      <y>20.92477</y>
+    </location>
+  </place>
+  <place place_id="5955">
+    <name>CORPORATIVO GASOLINERO DEL CARIBE S.A. DE C.V.</name>
+    <cre_id>PL/4140/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.67592</x>
+      <y>20.99782</y>
+    </location>
+  </place>
+  <place place_id="9120">
+    <name>COMBUSTIBLES PERIFÉRICO SUR S.A. DE C.V.</name>
+    <cre_id>PL/7782/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.70238</x>
+      <y>20.98707</y>
+    </location>
+  </place>
+  <place place_id="22655">
+    <name>SERVICIOS KANASÍN S.A. DE C.V.</name>
+    <cre_id>PL/20133/EXP/ES/2017</cre_id>
+    <location>
+      <x>-89.66396</x>
+      <y>20.99079</y>
+    </location>
+  </place>
+  <place place_id="5401">
+    <name>ESTACIÓN MUESTRA 02, S.A. DE C.V.</name>
+    <cre_id>PL/5394/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.55203</x>
+      <y>20.96548</y>
+    </location>
+  </place>
+  <place place_id="13454">
+    <name>SERVICIO EL ROBLE S.A. DE C.V.</name>
+    <cre_id>PL/11310/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.53293</x>
+      <y>20.93742</y>
+    </location>
+  </place>
+  <place place_id="7143">
+    <name>COMBUSTIBLES Y LUBRICANTES CHICHI SUAREZ S.A. DE C.V.</name>
+    <cre_id>PL/3458/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.55274</x>
+      <y>20.98169</y>
+    </location>
+  </place>
+  <place place_id="5131">
+    <name>PETROMERIDA S.A. DE C.V.</name>
+    <cre_id>PL/6164/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.60182</x>
+      <y>20.95354</y>
+    </location>
+  </place>
+  <place place_id="5909">
+    <name>COMBUSTIBLES DE YUCATÁN S.A. DE C.V.</name>
+    <cre_id>PL/4027/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.6186</x>
+      <y>20.93836</y>
+    </location>
+  </place>
+  <place place_id="10975">
+    <name>COMBUSTIBLES Y LUBRICANTES DE MONTEJO S.A. DE C.V.</name>
+    <cre_id>PL/3034/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.64594</x>
+      <y>21.03176</y>
+    </location>
+  </place>
+  <place place_id="10821">
+    <name>COMBUSTIBLES Y LUBRICANTES DE MERIDA S.A. DE C.V.</name>
+    <cre_id>PL/3001/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.67367</x>
+      <y>20.9324</y>
+    </location>
+  </place>
+  <place place_id="5665">
+    <name>MEGASERVICIOS S.A. DE C.V.</name>
+    <cre_id>PL/6038/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.63538</x>
+      <y>21.02042</y>
+    </location>
+  </place>
+  <place place_id="7267">
+    <name>COMBUSTIBLES DE YUCATÁN S.A. DE C.V.</name>
+    <cre_id>PL/4019/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.65324</x>
+      <y>21.01147</y>
+    </location>
+  </place>
+  <place place_id="5942">
+    <name>CARBURANTES DE YÚCATAN S.A. DE C.V.</name>
+    <cre_id>PL/4557/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.64839</x>
+      <y>20.94267</y>
+    </location>
+  </place>
+  <place place_id="21481">
+    <name>SERVICIOS KANASIN S.A. DE C.V.</name>
+    <cre_id>PL/19184/EXP/ES/2016</cre_id>
+    <location>
+      <x>-89.57391</x>
+      <y>20.94175</y>
+    </location>
+  </place>
+  <place place_id="10865">
+    <name>COMBUSTIBLES Y LUBRICANTES VISTA ALEGRE S.A. DE C.V.</name>
+    <cre_id>PL/3036/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.58586</x>
+      <y>21.01036</y>
+    </location>
+  </place>
+  <place place_id="5449">
+    <name>ABOL ESTACIONES DE SERVICIO S.A. DE C.V.</name>
+    <cre_id>PL/5180/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.58533</x>
+      <y>21.0049</y>
+    </location>
+  </place>
+  <place place_id="21781">
+    <name>ESTACIÓN DE SERVICIO CAUCEL S.A. DE C.V.</name>
+    <cre_id>PL/19415/EXP/ES/2016</cre_id>
+    <location>
+      <x>-89.68209</x>
+      <y>21.00083</y>
+    </location>
+  </place>
+  <place place_id="6153">
+    <name>ESTACIÓN DE SERVICIO JUAN PABLO S.A. DE C.V.</name>
+    <cre_id>PL/3372/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.66315</x>
+      <y>20.96114</y>
+    </location>
+  </place>
+  <place place_id="7203">
+    <name>ESTACIÓN DE SERVICIOS LAS PALMAS S.A. DE C.V.</name>
+    <cre_id>PL/4463/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.6452</x>
+      <y>21.0461</y>
+    </location>
+  </place>
+  <place place_id="23400">
+    <name>Servicios Kanasín, S.A. DE C.V.</name>
+    <cre_id>PL/20677/EXP/ES/2017</cre_id>
+    <location>
+      <x>-89.68913</x>
+      <y>20.99984</y>
+    </location>
+  </place>
+  <place place_id="23282">
+    <name>CARBURANTES DE YUCATAN SA DE CV</name>
+    <cre_id>PL/20576/EXP/ES/2017</cre_id>
+    <location>
+      <x>-89.56924</x>
+      <y>21.01828</y>
+    </location>
+  </place>
+  <place place_id="28364">
+    <name>GASOLINERAS DEL SURESTE MEXICANO, S.A. DE C.V. (UMAN)</name>
+    <cre_id>PL/24392/EXP/ES/2022</cre_id>
+    <location>
+      <x>-89.73959</x>
+      <y>20.89067</y>
+    </location>
+  </place>
+  <place place_id="26111">
+    <name>COMBUSTIBLES ROSO DE LA PENINSULA S.A. DE C.V.</name>
+    <cre_id>PL/22351/EXP/ES/2019</cre_id>
+    <location>
+      <x>-89.56133</x>
+      <y>20.99525</y>
+    </location>
+  </place>
+  <place place_id="22475">
+    <name>CARBURANTES DE YÚCATAN S.A. DE C.V.</name>
+    <cre_id>PL/19996/EXP/ES/2017</cre_id>
+    <location>
+      <x>-89.67997</x>
+      <y>20.99239</y>
+    </location>
+  </place>
+  <place place_id="25503">
+    <name>FOMENTO GASOLINERO S.A. DE C.V.</name>
+    <cre_id>PL/21884/EXP/ES/2018</cre_id>
+    <location>
+      <x>-89.64447</x>
+      <y>21.06984</y>
+    </location>
+  </place>
+  <place place_id="29649">
+    <name>CORPORATIVO REGIONAL GASOLINERO, S.A. DE C.V.</name>
+    <cre_id>PL/25773/EXP/ES/2024</cre_id>
+    <location>
+      <x>-89.69951</x>
+      <y>20.99602</y>
+    </location>
+  </place>
+  <place place_id="29110">
+    <name>ESTACIÓN MUESTRA 03, S.A. DE C.V.</name>
+    <cre_id>PL/25247/EXP/ES/2023</cre_id>
+    <location>
+      <x>-89.6935</x>
+      <y>20.96213</y>
+    </location>
+  </place>
+  <place place_id="7150">
+    <name>CORPORATIVO GASOLINERO DEL CARIBE S.A. DE C.V.</name>
+    <cre_id>PL/4144/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.64254</x>
+      <y>21.05783</y>
+    </location>
+  </place>
+  <place place_id="5199">
+    <name>PROMOTORA DE GASOLINERIAS S.A. DE C.V.</name>
+    <cre_id>PL/5886/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.64239</x>
+      <y>21.02996</y>
+    </location>
+  </place>
+  <place place_id="21539">
+    <name>COMBUSTIBLES CHUBURNA S.A. DE C.V.</name>
+    <cre_id>PL/19224/EXP/ES/2016</cre_id>
+    <location>
+      <x>-89.58137</x>
+      <y>20.94484</y>
+    </location>
+  </place>
+  <place place_id="6302">
+    <name>COMBUSTIBLES DE YUCATÁN S.A. DE C.V.</name>
+    <cre_id>PL/4022/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.66344</x>
+      <y>20.99821</y>
+    </location>
+  </place>
+  <place place_id="8425">
+    <name>SERVICIO JARDINES S.A. DE C.V.</name>
+    <cre_id>PL/6384/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.56725</x>
+      <y>21.02053</y>
+    </location>
+  </place>
+  <place place_id="27452">
+    <name>RODCOM S.A. DE C.V.</name>
+    <cre_id>PL/23682/EXP/ES/2020</cre_id>
+    <location>
+      <x>-89.64579</x>
+      <y>21.0776</y>
+    </location>
+  </place>
+  <place place_id="6432">
+    <name>FOMENTO GASOLINERO S.A. DE C.V.</name>
+    <cre_id>PL/4030/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.61742</x>
+      <y>20.91448</y>
+    </location>
+  </place>
+  <place place_id="16181">
+    <name>ESTACIÓN MUESTRA 04, S.A. DE C.V.</name>
+    <cre_id>PL/13635/EXP/ES/2016</cre_id>
+    <location>
+      <x>-89.73672</x>
+      <y>20.89227</y>
+    </location>
+  </place>
+  <place place_id="6149">
+    <name>CORPORATIVO GASOLINERO DEL CARIBE S.A. DE C.V.</name>
+    <cre_id>PL/4142/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.63701</x>
+      <y>20.94902</y>
+    </location>
+  </place>
+  <place place_id="22440">
+    <name>LURPE COMBUSTIBLES PENINSULARES S.A. DE C.V.</name>
+    <cre_id>PL/19972/EXP/ES/2017</cre_id>
+    <location>
+      <x>-89.56697</x>
+      <y>21.03102</y>
+    </location>
+  </place>
+  <place place_id="8622">
+    <name>IMPULSO ENERGÉTICO S.A. DE C.V.</name>
+    <cre_id>PL/7550/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.63285</x>
+      <y>21.03035</y>
+    </location>
+  </place>
+  <place place_id="21776">
+    <name>CARBURANTES DE YÚCATAN S.A. DE C.V.</name>
+    <cre_id>PL/19410/EXP/ES/2016</cre_id>
+    <location>
+      <x>-89.56958</x>
+      <y>21.02559</y>
+    </location>
+  </place>
+  <place place_id="6873">
+    <name>COMBUSTIBLES DE YUCATÁN S.A. DE C.V.</name>
+    <cre_id>PL/4013/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.62833</x>
+      <y>20.99734</y>
+    </location>
+  </place>
+  <place place_id="6017">
+    <name>COMBUSTIBLES DE YUCATÁN S.A. DE C.V.</name>
+    <cre_id>PL/4014/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.59332</x>
+      <y>20.93975</y>
+    </location>
+  </place>
+  <place place_id="22651">
+    <name>SERVICIO 3 S.A. DE C.V.</name>
+    <cre_id>PL/20128/EXP/ES/2017</cre_id>
+    <location>
+      <x>-89.65188</x>
+      <y>21.03994</y>
+    </location>
+  </place>
+  <place place_id="22871">
+    <name>PROMOTORA DE GASOLINERIAS S.A. DE C.V.</name>
+    <cre_id>PL/20287/EXP/ES/2017</cre_id>
+    <location>
+      <x>-89.70869</x>
+      <y>20.9787</y>
+    </location>
+  </place>
+  <place place_id="9839">
+    <name>NACIONAL DE COMBUSTIBLES Y LUBRICANTES S.A. DE C.V.</name>
+    <cre_id>PL/8538/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18762</x>
+      <y>19.45512</y>
+    </location>
+  </place>
+  <place place_id="3361">
+    <name>SERVICIO AUTOMOTRIZ INSURGENTES S.A. DE C.V.</name>
+    <cre_id>PL/1613/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18001</x>
+      <y>19.36972</y>
+    </location>
+  </place>
+  <place place_id="5707">
+    <name>GASOLINERÍA ALTADENA S.A. DE C.V.</name>
+    <cre_id>PL/5393/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18267</x>
+      <y>19.50405</y>
+    </location>
+  </place>
+  <place place_id="2884">
+    <name>GRAFEL S. A.</name>
+    <cre_id>PL/1308/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.15749</x>
+      <y>19.46442</y>
+    </location>
+  </place>
+  <place place_id="8360">
+    <name>OPERADORA MÉXICO TACUBA S.A. DE C.V.</name>
+    <cre_id>PL/6938/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18215</x>
+      <y>19.45768</y>
+    </location>
+  </place>
+  <place place_id="10981">
+    <name>MARQUICE S.A. DE C.V.</name>
+    <cre_id>PL/3192/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.0564</x>
+      <y>19.41928</y>
+    </location>
+  </place>
+  <place place_id="2715">
+    <name>GPDC Estaciones de Servicio, S. A. DE C. V.</name>
+    <cre_id>PL/1444/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.17624</x>
+      <y>19.43496</y>
+    </location>
+  </place>
+  <place place_id="8520">
+    <name>ESTACIÓN DE SERVICIO MENORCA S.A. DE C.V.</name>
+    <cre_id>PL/6759/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.1293</x>
+      <y>19.42305</y>
+    </location>
+  </place>
+  <place place_id="2703">
+    <name>SERVICIO CHURUBUSCO S.A. DE C.V.</name>
+    <cre_id>PL/1403/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.1461</x>
+      <y>19.3508</y>
+    </location>
+  </place>
+  <place place_id="9485">
+    <name>SERVICIO FAS SA</name>
+    <cre_id>PL/8716/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.2119</x>
+      <y>19.52122</y>
+    </location>
+  </place>
+  <place place_id="3448">
+    <name>ESTACIÓN MUESTRA 05, S.A. DE C.V.</name>
+    <cre_id>PL/1624/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.05653</x>
+      <y>19.41301</y>
+    </location>
+  </place>
+  <place place_id="7871">
+    <name>GASOLINERÍA CANARIAS S.A. DE C.V.</name>
+    <cre_id>PL/6928/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.23962</x>
+      <y>19.46611</y>
+    </location>
+  </place>
+  <place place_id="10489">
+    <name>SERVICIOS SIMPA S.A. DE C.V.</name>
+    <cre_id>PL/9714/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.11678</x>
+      <y>19.39779</y>
+    </location>
+  </place>
+  <place place_id="8198">
+    <name>CONXO S.A. DE C.V.</name>
+    <cre_id>PL/6944/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18111</x>
+      <y>19.39519</y>
+    </location>
+  </place>
+  <place place_id="6827">
+    <name>SERVICIO FERROCARRILES S.A. DE C.V.</name>
+    <cre_id>PL/4641/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.1535</x>
+      <y>19.44671</y>
+    </location>
+  </place>
+  <place place_id="11742">
+    <name>SERVICIO HARRIER S.A. DE C.V.</name>
+    <cre_id>PL/10319/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.00138</x>
+      <y>19.39114</y>
+    </location>
+  </place>
+  <place place_id="4579">
+    <name>SERVICIO MUSEO S.A. DE C.V.</name>
+    <cre_id>PL/2724/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.15618</x>
+      <y>19.44205</y>
+    </location>
+  </place>
+  <place place_id="7619">
+    <name>ESTACIÓN DE SERVICIO CALZADA DE LA VIGA S.A. DE C.V.</name>
+    <cre_id>PL/6369/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.13647</x>
+      <y>19.40696</y>
+    </location>
+  </place>
+  <place place_id="8829">
+    <name>SÚPER SERVICIO CARRETERA S.A. DE C.V.</name>
+    <cre_id>PL/7808/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.25469</x>
+      <y>19.38169</y>
+    </location>
+  </place>
+  <place place_id="7414">
+    <name>GAS ROAN S.A. DE C.V.</name>
+    <cre_id>PL/4252/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.14552</x>
+      <y>19.3986</y>
+    </location>
+  </place>
+  <place place_id="5521">
+    <name>JU VITA S.A. DE C.V.</name>
+    <cre_id>PL/5267/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.07862</x>
+      <y>19.37629</y>
+    </location>
+  </place>
+  <place place_id="4150">
+    <name>GASOLINERÍA MURCIA S.A. DE C.V.</name>
+    <cre_id>PL/2468/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18784</x>
+      <y>19.37662</y>
+    </location>
+  </place>
+  <place place_id="3697">
+    <name>SERVICIOS DEXEL SA DE CV</name>
+    <cre_id>PL/2067/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.22681</x>
+      <y>19.493</y>
+    </location>
+  </place>
+  <place place_id="13139">
+    <name>OPERADORA DE MINIESTACIONES COMBUSERV S.A. DE C.V.</name>
+    <cre_id>PL/10917/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.22359</x>
+      <y>19.47143</y>
+    </location>
+  </place>
+  <place place_id="3311">
+    <name>HR SOL SERVICIOS ADMINISTRATIVOS FONDO 3 S.A DE C.V.</name>
+    <cre_id>PL/1843/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.21637</x>
+      <y>19.4542</y>
+    </location>
+  </place>
+  <place place_id="10893">
+    <name>CONSORCIO GASOLINERO PLUS S.A. DE C.V.</name>
+    <cre_id>PL/3203/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.1388</x>
+      <y>19.44662</y>
+    </location>
+  </place>
+  <place place_id="12882">
+    <name>Estación de Servicio Teramo, S.A. de C.V.</name>
+    <cre_id>PL/10758/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.21813</x>
+      <y>19.32804</y>
+    </location>
+  </place>
+  <place place_id="3650">
+    <name>SERVICIO EJE 10 S.A. DE C.V.</name>
+    <cre_id>PL/1738/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.17332</x>
+      <y>19.3364</y>
+    </location>
+  </place>
+  <place place_id="2807">
+    <name>ESTACIÓN DE SERVICIO NUEVO MILENIO S.A. DE C.V.</name>
+    <cre_id>PL/1000/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.08612</x>
+      <y>19.44235</y>
+    </location>
+  </place>
+  <place place_id="8664">
+    <name>INMOBILIARIA TERMINAL DE CARGA ORIENTE S.A. DE C.V.</name>
+    <cre_id>PL/7740/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.04013</x>
+      <y>19.37312</y>
+    </location>
+  </place>
+  <place place_id="8187">
+    <name>CONSORCIO GASOLINERO PLUS S.A. DE C.V.</name>
+    <cre_id>PL/6706/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.13254</x>
+      <y>19.38864</y>
+    </location>
+  </place>
+  <place place_id="7849">
+    <name>OPERADORA DE MINIESTACIONES COMBUSERV, S.A. DE C.V</name>
+    <cre_id>PL/6691/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.03342</x>
+      <y>19.34363</y>
+    </location>
+  </place>
+  <place place_id="28378">
+    <name>CR 88, S.A.P.I. DE C.V.</name>
+    <cre_id>PL/24409/EXP/ES/2022</cre_id>
+    <location>
+      <x>-99.15962</x>
+      <y>19.43173</y>
+    </location>
+  </place>
+  <place place_id="5022">
+    <name>SERVICIO APATLACO S.A. DE C.V.</name>
+    <cre_id>PL/5330/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.11102</x>
+      <y>19.38103</y>
+    </location>
+  </place>
+  <place place_id="11085">
+    <name>CONSORCIO GASOLINERO PLUS S.A. DE C.V.</name>
+    <cre_id>PL/3211/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.1825</x>
+      <y>19.41599</y>
+    </location>
+  </place>
+  <place place_id="7303">
+    <name>ESTACIÓN MUESTRA 06, S.A. DE C.V.</name>
+    <cre_id>PL/4962/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.0306</x>
+      <y>19.38185</y>
+    </location>
+  </place>
+  <place place_id="4055">
+    <name>IMPULSORA DE SERVICIOS AUTOMOTRICES S.A. DE C.V.</name>
+    <cre_id>PL/2434/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.22556</x>
+      <y>19.52629</y>
+    </location>
+  </place>
+  <place place_id="9327">
+    <name>SERVICIOS CIUDAD JARDIN S.A. DE C.V.</name>
+    <cre_id>PL/8185/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.14257</x>
+      <y>19.33665</y>
+    </location>
+  </place>
+  <place place_id="2782">
+    <name>GASOLINERÍA COACALCO S.A. DE C.V.</name>
+    <cre_id>PL/953/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.05354</x>
+      <y>19.49376</y>
+    </location>
+  </place>
+  <place place_id="2975">
+    <name>GASOLINERA EL RUEDO S.A. DE C.V.</name>
+    <cre_id>PL/952/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.14684</x>
+      <y>19.47433</y>
+    </location>
+  </place>
+  <place place_id="7988">
+    <name>CONSORCIO GASOLINERO PLUS S.A. DE C.V.</name>
+    <cre_id>PL/6705/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18761</x>
+      <y>19.34741</y>
+    </location>
+  </place>
+  <place place_id="6695">
+    <name>SERVICIO GRAN VIA S.A. DE C.V.</name>
+    <cre_id>PL/3424/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.20667</x>
+      <y>19.54102</y>
+    </location>
+  </place>
+  <place place_id="3230">
+    <name>ESTACIÓN TERMINAL DEL NORTE S.A. DE C.V.</name>
+    <cre_id>PL/2017/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.14442</x>
+      <y>19.49026</y>
+    </location>
+  </place>
+  <place place_id="11479">
+    <name>NACIONAL DE COMBUSTIBLES Y LUBRICANTES S.A. DE C.V.</name>
+    <cre_id>PL/10087/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.15044</x>
+      <y>19.45354</y>
+    </location>
+  </place>
+  <place place_id="3169">
+    <name>LAS MEJORES ESTACIONES S.A DE C.V</name>
+    <cre_id>PL/1489/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18319</x>
+      <y>19.54436</y>
+    </location>
+  </place>
+  <place place_id="7787">
+    <name>CONSORCIO GASOLINERO PLUS S.A. DE C.V.</name>
+    <cre_id>PL/6683/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.17561</x>
+      <y>19.40159</y>
+    </location>
+  </place>
+  <place place_id="6707">
+    <name>ESTACIÓN MUESTRA 07, S.A. DE C.V.</name>
+    <cre_id>PL/4769/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.0976</x>
+      <y>19.35708</y>
+    </location>
+  </place>
+  <place place_id="2590">
+    <name>SERVICIO SEIS GIAR S. A. DE C. V. </name>
+    <cre_id>PL/1405/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18771</x>
+      <y>19.48226</y>
+    </location>
+  </place>
+  <place place_id="10351">
+    <name>GASOLINERA ACUEDUCTO GUADALUPE S.A. DE C.V.</name>
+    <cre_id>PL/9704/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.15761</x>
+      <y>19.52753</y>
+    </location>
+  </place>
+  <place place_id="2799">
+    <name>ESTACIÓN DE SERVICIO GAALBO S.A. DE C.V.</name>
+    <cre_id>PL/978/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.1833</x>
+      <y>19.44335</y>
+    </location>
+  </place>
+  <place place_id="28081">
+    <name>PETROMAX SA DE CV</name>
+    <cre_id>PL/24302/EXP/ES/2022</cre_id>
+    <location>
+      <x>-100.4205</x>
+      <y>25.74304</y>
+    </location>
+  </place>
+  <place place_id="9632">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/8198/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.4006</x>
+      <y>25.76353</y>
+    </location>
+  </place>
+  <place place_id="9814">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/8204/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2952</x>
+      <y>25.69842</y>
+    </location>
+  </place>
+  <place place_id="6987">
+    <name>ESTACIÓN DE SERVICIO LÓPEZ MATEOS S.A. DE C.V.</name>
+    <cre_id>PL/4160/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2662</x>
+      <y>25.71883</y>
+    </location>
+  </place>
+  <place place_id="7595">
+    <name>OPERADORA ZARI S.A. DE C.V.</name>
+    <cre_id>PL/6548/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2996</x>
+      <y>25.63284</y>
+    </location>
+  </place>
+  <place place_id="12197">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/12551/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3487</x>
+      <y>25.70514</y>
+    </location>
+  </place>
+  <place place_id="8044">
+    <name>COMBUSTIBLES TERMOGAS S.A. DE C.V.</name>
+    <cre_id>PL/6656/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.1967</x>
+      <y>25.66143</y>
+    </location>
+  </place>
+  <place place_id="9996">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/9174/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.1816</x>
+      <y>25.70952</y>
+    </location>
+  </place>
+  <place place_id="9198">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/7768/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.266</x>
+      <y>25.68273</y>
+    </location>
+  </place>
+  <place place_id="9895">
+    <name>SERVICIO SAN BERNABE S.A. DE C.V.</name>
+    <cre_id>PL/8662/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3982</x>
+      <y>25.75733</y>
+    </location>
+  </place>
+  <place place_id="9050">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/7657/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3307</x>
+      <y>25.68672</y>
+    </location>
+  </place>
+  <place place_id="2417">
+    <name>PETROMAX S.A. DE C.V.</name>
+    <cre_id>PL/432/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2656</x>
+      <y>25.68003</y>
+    </location>
+  </place>
+  <place place_id="2500">
+    <name>PETROMAX S.A. DE C.V.</name>
+    <cre_id>PL/596/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.243</x>
+      <y>25.76412</y>
+    </location>
+  </place>
+  <place place_id="6100">
+    <name>PETROMAX, S.A. DE C.V.</name>
+    <cre_id>PL/4547/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.4206</x>
+      <y>25.67471</y>
+    </location>
+  </place>
+  <place place_id="9110">
+    <name>SERVICIOS GASOLINEROS DE MEXICO, S.A. DE C.V.</name>
+    <cre_id>PL/7865/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3679</x>
+      <y>25.76904</y>
+    </location>
+  </place>
+  <place place_id="12592">
+    <name>MINIEXPRESS MÉXICO NORTE S. DE R. L. DE C. V.</name>
+    <cre_id>PL/10617/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.1888</x>
+      <y>25.64972</y>
+    </location>
+  </place>
+  <place place_id="10993">
+    <name>SERVICIO TOPO CHICO S.A. DE C.V.</name>
+    <cre_id>PL/2932/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3424</x>
+      <y>25.7226</y>
+    </location>
+  </place>
+  <place place_id="2401">
+    <name>PETROMAX S.A. DE C.V.</name>
+    <cre_id>PL/609/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2486</x>
+      <y>25.78408</y>
+    </location>
+  </place>
+  <place place_id="2370">
+    <name>PETROMAX S.A. DE C.V.</name>
+    <cre_id>PL/481/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.1764</x>
+      <y>25.69438</y>
+    </location>
+  </place>
+  <place place_id="14487">
+    <name>SÚPER SERVICIO GALVAN S.A. DE C.V.</name>
+    <cre_id>PL/12860/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.264</x>
+      <y>25.70978</y>
+    </location>
+  </place>
+  <place place_id="13123">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/10903/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2585</x>
+      <y>25.72548</y>
+    </location>
+  </place>
+  <place place_id="6823">
+    <name>GS GAS SENDERO S.A. DE C.V.</name>
+    <cre_id>PL/3913/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3047</x>
+      <y>25.7691</y>
+    </location>
+  </place>
+  <place place_id="10675">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/9710/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.4538</x>
+      <y>25.69675</y>
+    </location>
+  </place>
+  <place place_id="9842">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/8446/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.1917</x>
+      <y>25.67484</y>
+    </location>
+  </place>
+  <place place_id="11167">
+    <name>RUGA COMBUSTIBLES S.A. DE C.V.</name>
+    <cre_id>PL/3126/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.1883</x>
+      <y>25.6877</y>
+    </location>
+  </place>
+  <place place_id="8978">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/7968/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2102</x>
+      <y>25.73307</y>
+    </location>
+  </place>
+  <place place_id="6324">
+    <name>GS GAS OJO DE AGUA S.A. DE C.V.</name>
+    <cre_id>PL/3904/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2176</x>
+      <y>25.7746</y>
+    </location>
+  </place>
+  <place place_id="13507">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/12600/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3423</x>
+      <y>25.71691</y>
+    </location>
+  </place>
+  <place place_id="8638">
+    <name>SERVICIO EXPRESS LERMA S.A. DE C.V.</name>
+    <cre_id>PL/7937/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.1977</x>
+      <y>25.67445</y>
+    </location>
+  </place>
+  <place place_id="11006">
+    <name>RUGA COMBUSTIBLES S.A. DE C.V.</name>
+    <cre_id>PL/3124/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2122</x>
+      <y>25.69473</y>
+    </location>
+  </place>
+  <place place_id="7854">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/6869/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3143</x>
+      <y>25.70643</y>
+    </location>
+  </place>
+  <place place_id="2152">
+    <name>PETROMAX S.A. DE C.V.</name>
+    <cre_id>PL/494/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2887</x>
+      <y>25.71853</y>
+    </location>
+  </place>
+  <place place_id="9056">
+    <name>STOP SYSTEM GAS S.A. DE C.V.</name>
+    <cre_id>PL/8040/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3055</x>
+      <y>25.65589</y>
+    </location>
+  </place>
+  <place place_id="8285">
+    <name>GRUPO GARP S.A. DE C.V.</name>
+    <cre_id>PL/7067/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3334</x>
+      <y>25.70504</y>
+    </location>
+  </place>
+  <place place_id="4097">
+    <name>SERVICIOS CHIMABEL S.A. DE C.V.</name>
+    <cre_id>PL/2546/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3738</x>
+      <y>25.73454</y>
+    </location>
+  </place>
+  <place place_id="10102">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/9153/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3718</x>
+      <y>25.67489</y>
+    </location>
+  </place>
+  <place place_id="3029">
+    <name>PETROMAX S.A. DE C.V.</name>
+    <cre_id>PL/1279/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3989</x>
+      <y>25.66074</y>
+    </location>
+  </place>
+  <place place_id="9178">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/7671/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.4438</x>
+      <y>25.68546</y>
+    </location>
+  </place>
+  <place place_id="2352">
+    <name>PETROMAX S.A. DE C.V.</name>
+    <cre_id>PL/566/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3175</x>
+      <y>25.72574</y>
+    </location>
+  </place>
+  <place place_id="4728">
+    <name>COMERCIALIZADORA CMBA S. A. P. I. DE C. V.</name>
+    <cre_id>PL/5661/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.4545</x>
+      <y>25.67477</y>
+    </location>
+  </place>
+  <place place_id="28103">
+    <name>SERVICIO PETRO SANTIAGO S.A. DE C.V. </name>
+    <cre_id>PL/24351/EXP/ES/2022</cre_id>
+    <location>
+      <x>-100.2457</x>
+      <y>25.58612</y>
+    </location>
+  </place>
+  <place place_id="6398">
+    <name>SERVICIOS GASOLINEROS DE MEXICO S.A. DE C.V.</name>
+    <cre_id>PL/3653/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.4429</x>
+      <y>25.67529</y>
+    </location>
+  </place>
+  <place place_id="3692">
+    <name>ORSAN DEL NORTE S.A. DE C.V.</name>
+    <cre_id>PL/2153/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2041</x>
+      <y>25.72265</y>
+    </location>
+  </place>
+  <place place_id="21141">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/18931/EXP/ES/2016</cre_id>
+    <location>
+      <x>-100.291</x>
+      <y>25.7684</y>
+    </location>
+  </place>
+  <place place_id="5482">
+    <name>PETRO SAV LINCOLN S.A. DE C.V.</name>
+    <cre_id>PL/6121/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.4284</x>
+      <y>25.77459</y>
+    </location>
+  </place>
+  <place place_id="8669">
+    <name>ENERGÉTICOS Y DERIVADOS SAN ROQUE S.A. DE C.V.</name>
+    <cre_id>PL/7842/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2054</x>
+      <y>25.65288</y>
+    </location>
+  </place>
+  <place place_id="8649">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/8049/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2635</x>
+      <y>25.59771</y>
+    </location>
+  </place>
+  <place place_id="2465">
+    <name>PETROMAX S.A. DE C.V.</name>
+    <cre_id>PL/426/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2683</x>
+      <y>25.60693</y>
+    </location>
+  </place>
+  <place place_id="4089">
+    <name>ORSAN DEL NORTE S.A. DE C.V.</name>
+    <cre_id>PL/2253/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.2844</x>
+      <y>25.71555</y>
+    </location>
+  </place>
+  <place place_id="8992">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/7493/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3507</x>
+      <y>25.71437</y>
+    </location>
+  </place>
+  <place place_id="9004">
+    <name>ESTACIÓN MUESTRA 08, S.A. DE C.V.</name>
+    <cre_id>PL/7721/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4099</x>
+      <y>20.6284</y>
+    </location>
+  </place>
+  <place place_id="13197">
+    <name>PETROMAX, S.A. DE C.V.</name>
+    <cre_id>PL/11951/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3551</x>
+      <y>20.6761</y>
+    </location>
+  </place>
+  <place place_id="5787">
+    <name>BECKTROP GDL, S.A. DE C.V.</name>
+    <cre_id>PL/3229/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3143</x>
+      <y>20.72913</y>
+    </location>
+  </place>
+  <place place_id="3517">
+    <name>GAXCO OBELISCO S.A. DE C.V.</name>
+    <cre_id>PL/1807/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3803</x>
+      <y>20.71605</y>
+    </location>
+  </place>
+  <place place_id="10043">
+    <name>ENERGÍA FATIMA S.A. DE C.V.</name>
+    <cre_id>PL/8982/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4309</x>
+      <y>20.74139</y>
+    </location>
+  </place>
+  <place place_id="28895">
+    <name>ENERGETICA PETROTLAQ, SOCIEDAD ANONIMA DE CAPITAL VARIABLE</name>
+    <cre_id>PL/25049/EXP/ES/2023</cre_id>
+    <location>
+      <x>-103.3808</x>
+      <y>20.59517</y>
+    </location>
+  </place>
+  <place place_id="9633">
+    <name>ESTACIÓN MUESTRA 09, S.A. DE C.V.</name>
+    <cre_id>PL/8342/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4371</x>
+      <y>20.65886</y>
+    </location>
+  </place>
+  <place place_id="8033">
+    <name>SUPERSERVICIO EL OBRERO S.A. DE C.V.</name>
+    <cre_id>PL/6372/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3118</x>
+      <y>20.69171</y>
+    </location>
+  </place>
+  <place place_id="26316">
+    <name>ESTACIÓN DE SERVICIO LA RESERVA S.A. DE C.V. </name>
+    <cre_id>PL/22583/EXP/ES/2019</cre_id>
+    <location>
+      <x>-103.2951</x>
+      <y>20.68371</y>
+    </location>
+  </place>
+  <place place_id="8516">
+    <name>GASOLINA Y SERVICIOS QUINTA FEDERALISMO S.A. DE C.V.</name>
+    <cre_id>PL/6666/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3507</x>
+      <y>20.73544</y>
+    </location>
+  </place>
+  <place place_id="4738">
+    <name>SERVICIO LAS CONCHITAS S.A. DE C.V.</name>
+    <cre_id>PL/5855/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3219</x>
+      <y>20.59241</y>
+    </location>
+  </place>
+  <place place_id="3592">
+    <name>SERVICIO EXTRARAPIDO S.A. DE C.V.</name>
+    <cre_id>PL/1865/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.34</x>
+      <y>20.76328</y>
+    </location>
+  </place>
+  <place place_id="3258">
+    <name>SERVICIOS GASOLINEROS DE MEXICO, S.A. DE C.V.</name>
+    <cre_id>PL/1993/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.432</x>
+      <y>20.63135</y>
+    </location>
+  </place>
+  <place place_id="3891">
+    <name>SERVICIOS INTEGRALES DE TLAQUEPAQUE S.A. DE C.V.</name>
+    <cre_id>PL/2392/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3338</x>
+      <y>20.59286</y>
+    </location>
+  </place>
+  <place place_id="24230">
+    <name>MONDYAL LAVANT SA DE CV </name>
+    <cre_id>PL/21072/EXP/ES/2018</cre_id>
+    <location>
+      <x>-103.3484</x>
+      <y>20.57561</y>
+    </location>
+  </place>
+  <place place_id="4779">
+    <name>FLECHA GRANA S.A. DE C.V.</name>
+    <cre_id>PL/5660/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3726</x>
+      <y>20.58118</y>
+    </location>
+  </place>
+  <place place_id="2379">
+    <name>BECKTROP OPERADORA S.A. DE C.V.</name>
+    <cre_id>PL/681/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4197</x>
+      <y>20.68804</y>
+    </location>
+  </place>
+  <place place_id="10980">
+    <name>INVERSERVICIOS EN GASOLINERAS S.A. DE C.V.</name>
+    <cre_id>PL/3107/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.416</x>
+      <y>20.61123</y>
+    </location>
+  </place>
+  <place place_id="14330">
+    <name>ESTACIÓN DE GASOLINERIA FERROCARRIL S.A. DE C.V.</name>
+    <cre_id>PL/12730/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3665</x>
+      <y>20.66339</y>
+    </location>
+  </place>
+  <place place_id="4048">
+    <name>GUILLE GASOLGRUPO S.A. DE C.V.</name>
+    <cre_id>PL/2427/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.2834</x>
+      <y>20.5627</y>
+    </location>
+  </place>
+  <place place_id="5541">
+    <name>SERVICIOS GASOLINEROS DE MEXICO S.A. DE C.V.</name>
+    <cre_id>PL/5706/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3403</x>
+      <y>20.75987</y>
+    </location>
+  </place>
+  <place place_id="5875">
+    <name>BECKTROP GDL, S.A. DE C.V.</name>
+    <cre_id>PL/3475/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3167</x>
+      <y>20.72247</y>
+    </location>
+  </place>
+  <place place_id="2169">
+    <name>GRUPO OCTANO S.A. DE C.V.</name>
+    <cre_id>PL/419/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4172</x>
+      <y>20.64037</y>
+    </location>
+  </place>
+  <place place_id="3571">
+    <name>GASOLINERA SANTA BARBARA S.A. DE C.V.</name>
+    <cre_id>PL/1785/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3297</x>
+      <y>20.63498</y>
+    </location>
+  </place>
+  <place place_id="9739">
+    <name>AUTOSERVICIOS AZTLÁN S.A. DE C.V.</name>
+    <cre_id>PL/8481/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.2719</x>
+      <y>20.61693</y>
+    </location>
+  </place>
+  <place place_id="12976">
+    <name>REAL TONALTECAS S.A. DE C.V.</name>
+    <cre_id>PL/10728/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.2458</x>
+      <y>20.62766</y>
+    </location>
+  </place>
+  <place place_id="8341">
+    <name>ESTACIÓN MUESTRA 10, S.A. DE C.V.</name>
+    <cre_id>PL/6623/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3141</x>
+      <y>20.70704</y>
+    </location>
+  </place>
+  <place place_id="21057">
+    <name>ECOESTACIÓN DE COMBUSTIBLES S.A. DE C.V.</name>
+    <cre_id>PL/19030/EXP/ES/2016</cre_id>
+    <location>
+      <x>-103.4304</x>
+      <y>20.73024</y>
+    </location>
+  </place>
+  <place place_id="13387">
+    <name>SUPERSERVICIO PABLO VALDEZ S.A. DE C.V.</name>
+    <cre_id>PL/11253/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.2826</x>
+      <y>20.67368</y>
+    </location>
+  </place>
+  <place place_id="7460">
+    <name>ESTACIÓN MUESTRA 11, S.A. DE C.V.</name>
+    <cre_id>PL/4809/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.363</x>
+      <y>20.66962</y>
+    </location>
+  </place>
+  <place place_id="3466">
+    <name>ANDUL OIL S.A. DE C.V.</name>
+    <cre_id>PL/1644/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4581</x>
+      <y>20.64861</y>
+    </location>
+  </place>
+  <place place_id="27471">
+    <name>PETROMAX S.A. de C.V</name>
+    <cre_id>PL/23696/EXP/ES/2020</cre_id>
+    <location>
+      <x>-103.4233</x>
+      <y>20.65988</y>
+    </location>
+  </place>
+  <place place_id="11560">
+    <name>PETROVAZ S.A. DE C.V.</name>
+    <cre_id>PL/10128/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.456</x>
+      <y>20.68832</y>
+    </location>
+  </place>
+  <place place_id="21483">
+    <name>COMBUSTIBLES MEDRANO S.A. DE C.V.</name>
+    <cre_id>PL/19188/EXP/ES/2016</cre_id>
+    <location>
+      <x>-103.2911</x>
+      <y>20.65234</y>
+    </location>
+  </place>
+  <place place_id="24112">
+    <name>GRUPO JGJ-LUAN SA DE CV</name>
+    <cre_id>PL/20959/EXP/ES/2018</cre_id>
+    <location>
+      <x>-103.439</x>
+      <y>20.76437</y>
+    </location>
+  </place>
+  <place place_id="25682">
+    <name>ALPEZ GAS S.A. DE C.V.</name>
+    <cre_id>PL/22052/EXP/ES/2019</cre_id>
+    <location>
+      <x>-103.3376</x>
+      <y>20.65223</y>
+    </location>
+  </place>
+  <place place_id="2984">
+    <name>COMBU-EXPRESS S.A. DE C.V.</name>
+    <cre_id>PL/959/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4839</x>
+      <y>20.71805</y>
+    </location>
+  </place>
+  <place place_id="10533">
+    <name>GRUPO OCTANO S.A. DE C.V.</name>
+    <cre_id>PL/9414/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3029</x>
+      <y>20.64203</y>
+    </location>
+  </place>
+  <place place_id="26289">
+    <name>GASOLINERA ALSO, SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE.</name>
+    <cre_id>PL/22594/EXP/ES/2019</cre_id>
+    <location>
+      <x>-103.4015</x>
+      <y>20.62835</y>
+    </location>
+  </place>
+  <place place_id="13384">
+    <name>MEGA SERVICIO ECOLOGICO DE GASOLINA S.A. DE C.V.</name>
+    <cre_id>PL/11250/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3075</x>
+      <y>20.66514</y>
+    </location>
+  </place>
+  <place place_id="8762">
+    <name>SERVICIO MARTIRES DEL TESORO S. DE R. L. DE C. V.</name>
+    <cre_id>PL/8041/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4073</x>
+      <y>20.61976</y>
+    </location>
+  </place>
+  <place place_id="8891">
+    <name>ESTACIÓN MUESTRA 12, S.A. DE C.V.</name>
+    <cre_id>PL/8032/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3517</x>
+      <y>20.54698</y>
+    </location>
+  </place>
+  <place place_id="8998">
+    <name>GASOLINERA MARTÍN S.A. DE C.V.</name>
+    <cre_id>PL/7773/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.433</x>
+      <y>20.60642</y>
+    </location>
+  </place>
+  <place place_id="8780">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/7479/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3522</x>
+      <y>20.64464</y>
+    </location>
+  </place>
+  <place place_id="3326">
+    <name>ESTACIÓN DE SERVICIO PATRIA UNIVERSIDAD S.A. DE C.V.</name>
+    <cre_id>PL/2002/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.42</x>
+      <y>20.68575</y>
+    </location>
+  </place>
+  <place place_id="10856">
+    <name>Simba Express SA de CV</name>
+    <cre_id>PL/3098/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3783</x>
+      <y>20.68769</y>
+    </location>
+  </place>
+  <place place_id="22232">
+    <name>ESTACIÓN LA 74 S.A. DE C.V.</name>
+    <cre_id>PL/19819/EXP/ES/2016</cre_id>
+    <location>
+      <x>-103.3102</x>
+      <y>20.65248</y>
+    </location>
+  </place>
+  <place place_id="3122">
+    <name>GRUPO INDUSTRIAL TAJALI S. A.</name>
+    <cre_id>PL/1165/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.346</x>
+      <y>20.66813</y>
+    </location>
+  </place>
+  <place place_id="4159">
+    <name>PETROMAX, S.A. DE C.V.</name>
+    <cre_id>PL/2297/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.3493</x>
+      <y>20.70651</y>
+    </location>
+  </place>
+  <place place_id="3164">
+    <name>SERVICIO LAS PIEDROTAS S.A. DE C.V.</name>
+    <cre_id>PL/1488/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.2827</x>
+      <y>20.64108</y>
+    </location>
+  </place>
+  <place place_id="6219">
+    <name>ESTACIÓN PIRU S.A. DE C.V.</name>
+    <cre_id>PL/3995/EXP/ES/2015</cre_id>
+    <location>
+      <x>-110.9545</x>
+      <y>29.06194</y>
+    </location>
+  </place>
+  <place place_id="10665">
+    <name>SERVICIO IMEPRIAL S.A. DE C.V.</name>
+    <cre_id>PL/9420/EXP/ES/2015</cre_id>
+    <location>
+      <x>-106.3783</x>
+      <y>31.72135</y>
+    </location>
+  </place>
+  <place place_id="5349">
+    <name>SUPER'S RAPÍDITOS BIP BIP S.A. DE C.V.</name>
+    <cre_id>PL/5202/EXP/ES/2015</cre_id>
+    <location>
+      <x>-106.3968</x>
+      <y>31.5741</y>
+    </location>
+  </place>
+  <place place_id="4362">
+    <name>GRUPO EMPRESARIAL 3 MIXTECAS S.A. DE C.V.</name>
+    <cre_id>PL/2629/EXP/ES/2015</cre_id>
+    <location>
+      <x>-97.78786</x>
+      <y>17.81246</y>
+    </location>
+  </place>
+  <place place_id="8679">
+    <name>GRUPO JESSY S.A. DE C.V.</name>
+    <cre_id>PL/7589/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.93634</x>
+      <y>18.85497</y>
+    </location>
+  </place>
+  <place place_id="22866">
+    <name>ENERGÍA DG S. DE R. L. DE C. V.</name>
+    <cre_id>PL/20282/EXP/ES/2017</cre_id>
+    <location>
+      <x>-93.21819</x>
+      <y>18.38951</y>
+    </location>
+  </place>
+  <place place_id="3096">
+    <name>MEGA GASOLINERAS S.A. DE C.V.</name>
+    <cre_id>PL/1191/EXP/ES/2015</cre_id>
+    <location>
+      <x>-101.6464</x>
+      <y>21.11008</y>
+    </location>
+  </place>
+  <place place_id="4122">
+    <name>ENERGÍA Y SERVICIOS COORDINADOS S.A. DE C.V.</name>
+    <cre_id>PL/2496/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.507</x>
+      <y>25.57895</y>
+    </location>
+  </place>
+  <place place_id="2043">
+    <name>PETROMAX S.A. DE C.V.</name>
+    <cre_id>PL/585/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.29977</x>
+      <y>26.03787</y>
+    </location>
+  </place>
+  <place place_id="20931">
+    <name>NACIONAL DE COMBUSTIBLES Y LUBRICANTES S.A. DE C.V.</name>
+    <cre_id>PL/13670/EXP/ES/2016</cre_id>
+    <location>
+      <x>-99.19423</x>
+      <y>19.58813</y>
+    </location>
+  </place>
+  <place place_id="5145">
+    <name>AUTOSERVICIO VILLA BONITA S.A. DE C.V.</name>
+    <cre_id>PL/6159/EXP/ES/2015</cre_id>
+    <location>
+      <x>-109.7072</x>
+      <y>23.16429</y>
+    </location>
+  </place>
+  <place place_id="14056">
+    <name>HIDROCARBUROS SANTA ANA S.A. DE C.V.</name>
+    <cre_id>PL/12021/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.71817</x>
+      <y>20.08528</y>
+    </location>
+  </place>
+  <place place_id="4106">
+    <name>ORSAN DEL NORTE S.A. DE C.V.</name>
+    <cre_id>PL/2264/EXP/ES/2015</cre_id>
+    <location>
+      <x>-101.4381</x>
+      <y>26.90107</y>
+    </location>
+  </place>
+  <place place_id="9179">
+    <name>E. S. G. E. S. S.A. DE C.V.</name>
+    <cre_id>PL/7825/EXP/ES/2015</cre_id>
+    <location>
+      <x>-90.52937</x>
+      <y>19.85007</y>
+    </location>
+  </place>
+  <place place_id="24163">
+    <name>ESTACIÓN MUESTRA 13, S.A. DE C.V.</name>
+    <cre_id>PL/21003/EXP/ES/2018</cre_id>
+    <location>
+      <x>-99.82717</x>
+      <y>20.70699</y>
+    </location>
+  </place>
+  <place place_id="2549">
+    <name>OPERADORA ALIANZA DE ESTACIONES DE SERVICIO S.A. DE C.V.</name>
+    <cre_id>PL/628/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.27911</x>
+      <y>19.38935</y>
+    </location>
+  </place>
+  <place place_id="3463">
+    <name>COMBUSTIBLES Y LUBRICANTES OJUELOS S.A. DE C.V.</name>
+    <cre_id>PL/1710/EXP/ES/2015</cre_id>
+    <location>
+      <x>-101.5741</x>
+      <y>21.87517</y>
+    </location>
+  </place>
+  <place place_id="6204">
+    <name>ESTACIÓN MUESTRA 14, S.A. DE C.V.</name>
+    <cre_id>PL/3749/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.41287</x>
+      <y>19.29085</y>
+    </location>
+  </place>
+  <place place_id="24168">
+    <name>ESTACIÓN DE SERVICIO EL TRIÁNGULO, S.A. DE C.V.</name>
+    <cre_id>PL/21008/EXP/ES/2018</cre_id>
+    <location>
+      <x>-99.02466</x>
+      <y>19.63293</y>
+    </location>
+  </place>
+  <place place_id="9429">
+    <name>LAZALDE S. A.</name>
+    <cre_id>PL/8373/EXP/ES/2015</cre_id>
+    <location>
+      <x>-101.4162</x>
+      <y>26.93285</y>
+    </location>
+  </place>
+  <place place_id="5095">
+    <name>SUPER'S RAPÍDITOS BIP BIP S.A. DE C.V.</name>
+    <cre_id>PL/5132/EXP/ES/2015</cre_id>
+    <location>
+      <x>-106.4182</x>
+      <y>31.72184</y>
+    </location>
+  </place>
+  <place place_id="25883">
+    <name>INTEGRADORA DE TRANSPORTISTAS FRONTERIZOS SA DE CV</name>
+    <cre_id>PL/22229/EXP/ES/2019</cre_id>
+    <location>
+      <x>-106.4201</x>
+      <y>31.6301</y>
+    </location>
+  </place>
+  <place place_id="7007">
+    <name>SERVICIO YU GAR S.A. DE C.V.</name>
+    <cre_id>PL/3493/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.22845</x>
+      <y>21.36655</y>
+    </location>
+  </place>
+  <place place_id="8826">
+    <name>SERVICIO PUENTE NACIONAL S.A. DE C.V.</name>
+    <cre_id>PL/7397/EXP/ES/2015</cre_id>
+    <location>
+      <x>-96.38474</x>
+      <y>19.36966</y>
+    </location>
+  </place>
+  <place place_id="22946">
+    <name>GRUPO GASOLINERO BUGATTI S.A. DE C.V.</name>
+    <cre_id>PL/20335/EXP/ES/2017</cre_id>
+    <location>
+      <x>-100.7738</x>
+      <y>20.62936</y>
+    </location>
+  </place>
+  <place place_id="9190">
+    <name>GASOLINERA FAZA SA DE CV</name>
+    <cre_id>PL/7739/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4347</x>
+      <y>25.53115</y>
+    </location>
+  </place>
+  <place place_id="11467">
+    <name>EL NUEVO SERVICIO PROLONGACIÓN REFORMA S.A. DE C.V.</name>
+    <cre_id>PL/10076/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.22738</x>
+      <y>19.06035</y>
+    </location>
+  </place>
+  <place place_id="4623">
+    <name>ESTACIÓN MUESTRA 15, S.A. DE C.V.</name>
+    <cre_id>PL/5663/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.1582</x>
+      <y>20.57092</y>
+    </location>
+  </place>
+  <place place_id="4467">
+    <name>EMERALD GAS SA DE CV</name>
+    <cre_id>PL/2651/EXP/ES/2015</cre_id>
+    <location>
+      <x>-107.5225</x>
+      <y>24.662</y>
+    </location>
+  </place>
+  <place place_id="11754">
+    <name>GASOLINERA REFORMA, SA DE CV</name>
+    <cre_id>PL/10329/EXP/ES/2015</cre_id>
+    <location>
+      <x>-110.1743</x>
+      <y>23.36704</y>
+    </location>
+  </place>
+  <place place_id="11199">
+    <name>EXPRESS LOS BECOS S.A. DE C.V.</name>
+    <cre_id>PL/5058/EXP/ES/2015</cre_id>
+    <location>
+      <x>-107.2715</x>
+      <y>24.63616</y>
+    </location>
+  </place>
+  <place place_id="11604">
+    <name>COMERCIAL ONASISS S.A. DE C.V.</name>
+    <cre_id>PL/10233/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.91222</x>
+      <y>19.55877</y>
+    </location>
+  </place>
+  <place place_id="11672">
+    <name>ESTACIÓN MUESTRA 16, S.A. DE C.V.</name>
+    <cre_id>PL/10204/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.1397</x>
+      <y>23.77268</y>
+    </location>
+  </place>
+  <place place_id="8123">
+    <name>ESTACIÓN MUESTRA 17, S.A. DE C.V.</name>
+    <cre_id>PL/7259/EXP/ES/2015</cre_id>
+    <location>
+      <x>-102.7764</x>
+      <y>20.81608</y>
+    </location>
+  </place>
+  <place place_id="3781">
+    <name>ESTACIÓN DE SERVICIO TLAQUILTENANGO S.A. DE C.V.</name>
+    <cre_id>PL/2224/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.15609</x>
+      <y>18.65047</y>
+    </location>
+  </place>
+  <place place_id="5015">
+    <name>ESTACIÓN MUESTRA 18, S.A. DE C.V.</name>
+    <cre_id>PL/5514/EXP/ES/2015</cre_id>
+    <location>
+      <x>-102.2782</x>
+      <y>21.6462</y>
+    </location>
+  </place>
+  <place place_id="4119">
+    <name>ENERGÍA Y SERVICIOS COORDINADOS S.A. DE C.V.</name>
+    <cre_id>PL/2524/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.4344</x>
+      <y>25.5562</y>
+    </location>
+  </place>
+  <place place_id="30617">
+    <name>MULTISERVICIOS DZIBALCHEN, S.A. DE C.V.</name>
+    <cre_id>CNE/PL/360/EXP/ES/2025</cre_id>
+    <location>
+      <x>-90.72786</x>
+      <y>18.60503</y>
+    </location>
+  </place>
+  <place place_id="8727">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/7654/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.1792</x>
+      <y>25.47946</y>
+    </location>
+  </place>
+  <place place_id="30300">
+    <name>OPERADORA DE COMBUSTIBLES NMG, S.A. DE C.V.</name>
+    <cre_id>CNE/PL/77/EXP/ES/2025</cre_id>
+    <location>
+      <x>-100.2727</x>
+      <y>20.66462</y>
+    </location>
+  </place>
+  <place place_id="7239">
+    <name>ESTACIÓN MUESTRA 19, S.A. DE C.V.</name>
+    <cre_id>PL/3978/EXP/ES/2015</cre_id>
+    <location>
+      <x>-106.9481</x>
+      <y>26.08448</y>
+    </location>
+  </place>
+  <place place_id="11567">
+    <name>MULTISERVICIOS LOS CIENES S.A. DE C.V.</name>
+    <cre_id>PL/10176/EXP/ES/2015</cre_id>
+    <location>
+      <x>-107.0055</x>
+      <y>28.77414</y>
+    </location>
+  </place>
+  <place place_id="28486">
+    <name>CORPORACIÓN GASOLINERA MILLENIUM, S.A. DE C.V.</name>
+    <cre_id>PL/24655/EXP/ES/2022</cre_id>
+    <location>
+      <x>-98.78104</x>
+      <y>19.90039</y>
+    </location>
+  </place>
+  <place place_id="5334">
+    <name>GASOLINERA MAPASTEPEC S.A. DE C.V.</name>
+    <cre_id>PL/5217/EXP/ES/2015</cre_id>
+    <location>
+      <x>-92.88828</x>
+      <y>15.45608</y>
+    </location>
+  </place>
+  <place place_id="13314">
+    <name>ARGUS GASOLINERA S.A. DE C.V.</name>
+    <cre_id>PL/12565/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.6975</x>
+      <y>20.68023</y>
+    </location>
+  </place>
+  <place place_id="2502">
+    <name>SERVICIO EL TRIÁNGULO DEL REFUGIO S. DE R. L. DE C. V.</name>
+    <cre_id>PL/667/EXP/ES/2015</cre_id>
+    <location>
+      <x>-117.0456</x>
+      <y>32.52269</y>
+    </location>
+  </place>
+  <place place_id="6152">
+    <name>GASOLINERA REFORMA, SA DE CV</name>
+    <cre_id>PL/4244/EXP/ES/2015</cre_id>
+    <location>
+      <x>-112.1869</x>
+      <y>30.75376</y>
+    </location>
+  </place>
+  <place place_id="13702">
+    <name>ESTACIÓN MUESTRA 20, S.A. DE C.V.</name>
+    <cre_id>PL/11437/EXP/ES/2015</cre_id>
+    <location>
+      <x>-96.43067</x>
+      <y>17.29375</y>
+    </location>
+  </place>
+  <place place_id="9137">
+    <name>PROVEEDORA GARMA DE ENERGÉTICOS S. DE R. L.</name>
+    <cre_id>PL/7986/EXP/ES/2015</cre_id>
+    <location>
+      <x>-97.7748</x>
+      <y>18.9516</y>
+    </location>
+  </place>
+  <place place_id="5060">
+    <name>ESTACIÓN MUESTRA 21, S.A. DE C.V.</name>
+    <cre_id>PL/5319/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.16492</x>
+      <y>23.72067</y>
+    </location>
+  </place>
+  <place place_id="28423">
+    <name>SERVICIO CALIPSO, S. DE R.L. DE C.V.</name>
+    <cre_id>PL/24598/EXP/ES/2022</cre_id>
+    <location>
+      <x>-101.4</x>
+      <y>26.88104</y>
+    </location>
+  </place>
+  <place place_id="14269">
+    <name>SERVICIOS Y COMBUSTIBLES LÁZARO CÁRDENAS S.A. DE C.V.</name>
+    <cre_id>PL/12688/EXP/ES/2015</cre_id>
+    <location>
+      <x>-102.2123</x>
+      <y>17.96983</y>
+    </location>
+  </place>
+  <place place_id="2593">
+    <name>SERVICIOS JAZMIN S.A. DE C.V.</name>
+    <cre_id>PL/1479/EXP/ES/2015</cre_id>
+    <location>
+      <x>-86.87553</x>
+      <y>20.91119</y>
+    </location>
+  </place>
+  <place place_id="13699">
+    <name>BELLAS ARTES GASOLINERA, SA DE CV</name>
+    <cre_id>PL/11432/EXP/ES/2015</cre_id>
+    <location>
+      <x>-115.4606</x>
+      <y>32.61374</y>
+    </location>
+  </place>
+  <place place_id="7861">
+    <name>ESTACIÓN MUESTRA 22, S.A. DE C.V.</name>
+    <cre_id>PL/6482/EXP/ES/2015</cre_id>
+    <location>
+      <x>-105.4942</x>
+      <y>27.85543</y>
+    </location>
+  </place>
+  <place place_id="26313">
+    <name>GASOLAP SA DE CV</name>
+    <cre_id>PL/22592/EXP/ES/2019</cre_id>
+    <location>
+      <x>-100.256</x>
+      <y>20.57762</y>
+    </location>
+  </place>
+  <place place_id="3876">
+    <name>SERVICIO ACAMBARO S.A. DE C.V.</name>
+    <cre_id>PL/2242/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.7317</x>
+      <y>20.0368</y>
+    </location>
+  </place>
+  <place place_id="28629">
+    <name>OPERADORA DE COMBUSTIBLES GONZALEZ S.A. DE C.V.</name>
+    <cre_id>PL/24755/EXP/ES/2022</cre_id>
+    <location>
+      <x>-100.5636</x>
+      <y>28.7224</y>
+    </location>
+  </place>
+  <place place_id="7173">
+    <name>INMOBILIARIA KILIKIS S.A. DE C.V.</name>
+    <cre_id>PL/4479/EXP/ES/2015</cre_id>
+    <location>
+      <x>-117.0126</x>
+      <y>32.51559</y>
+    </location>
+  </place>
+  <place place_id="13390">
+    <name>GASOLINERA RUBIOS S.A. DE C.V.</name>
+    <cre_id>PL/12576/EXP/ES/2015</cre_id>
+    <location>
+      <x>-108.6826</x>
+      <y>25.76808</y>
+    </location>
+  </place>
+  <place place_id="9242">
+    <name>PROMOTORA CORCAN S.A. DE C.V.</name>
+    <cre_id>PL/8017/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.16019</x>
+      <y>23.74539</y>
+    </location>
+  </place>
+  <place place_id="5435">
+    <name>PETRO G. S.A. DE C.V.</name>
+    <cre_id>PL/5183/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.30227</x>
+      <y>26.07005</y>
+    </location>
+  </place>
+  <place place_id="9009">
+    <name>SERVICIO XILITLA S.A. DE C.V.</name>
+    <cre_id>PL/7506/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.98528</x>
+      <y>21.38778</y>
+    </location>
+  </place>
+  <place place_id="6474">
+    <name>ESTACIÓN MUESTRA 23, S.A. DE C.V.</name>
+    <cre_id>PL/4357/EXP/ES/2015</cre_id>
+    <location>
+      <x>-102.6116</x>
+      <y>22.77046</y>
+    </location>
+  </place>
+  <place place_id="13872">
+    <name>ENERGÉTICOS Y DERIVADOS DE MUZQUIZ S.A. DE C.V.</name>
+    <cre_id>PL/11518/EXP/ES/2015</cre_id>
+    <location>
+      <x>-101.1356</x>
+      <y>27.86997</y>
+    </location>
+  </place>
+  <place place_id="14216">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/12673/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.466</x>
+      <y>25.55824</y>
+    </location>
+  </place>
+  <place place_id="12915">
+    <name>VISTA AL PACIFICO S.A. DE C.V.</name>
+    <cre_id>PL/10784/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3141</x>
+      <y>18.57209</y>
+    </location>
+  </place>
+  <place place_id="8462">
+    <name>COMBUSTIBLES EL REY, S. DE R.L. DE C.V.</name>
+    <cre_id>PL/7288/EXP/ES/2015</cre_id>
+    <location>
+      <x>-115.3551</x>
+      <y>32.65337</y>
+    </location>
+  </place>
+  <place place_id="26051">
+    <name>SERVICIO LA BARDA BLANCA S.A. DE C.V.</name>
+    <cre_id>PL/22419/EXP/ES/2019</cre_id>
+    <location>
+      <x>-97.04125</x>
+      <y>20.08064</y>
+    </location>
+  </place>
+  <place place_id="6479">
+    <name>COMBUSTIBLES DE CANCÚN S.A. DE C.V.</name>
+    <cre_id>PL/3394/EXP/ES/2015</cre_id>
+    <location>
+      <x>-86.83234</x>
+      <y>21.1558</y>
+    </location>
+  </place>
+  <place place_id="24117">
+    <name>MEGA GASOLINERAS, S. A. DE C. V. </name>
+    <cre_id>PL/20964/EXP/ES/2018</cre_id>
+    <location>
+      <x>-100.3915</x>
+      <y>21.00386</y>
+    </location>
+  </place>
+  <place place_id="5964">
+    <name>SERVICIO PLUS TEPEJI S.A. DE C.V.</name>
+    <cre_id>PL/4459/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.34007</x>
+      <y>19.93589</y>
+    </location>
+  </place>
+  <place place_id="6775">
+    <name>ESTACIÓN DE SERVICIO NORTE DE PROGRESO S.A. DE C.V.</name>
+    <cre_id>PL/4681/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.18617</x>
+      <y>20.25781</y>
+    </location>
+  </place>
+  <place place_id="9892">
+    <name>GASOLINERA DE VILLA HIDALGO S.A. DE C.V.</name>
+    <cre_id>PL/8647/EXP/ES/2015</cre_id>
+    <location>
+      <x>-105.234</x>
+      <y>21.74238</y>
+    </location>
+  </place>
+  <place place_id="30292">
+    <name>LOS PARAJES 4 PINOS, S.A. DE C.V.</name>
+    <cre_id>CNE/PL/61/EXP/ES/2025</cre_id>
+    <location>
+      <x>-102.3862</x>
+      <y>19.5516</y>
+    </location>
+  </place>
+  <place place_id="6548">
+    <name>INTEGRADORA DE SERVICIOS OCOZOCOAUTLA S.A. DE C.V.</name>
+    <cre_id>PL/3658/EXP/ES/2015</cre_id>
+    <location>
+      <x>-93.8163</x>
+      <y>18.03105</y>
+    </location>
+  </place>
+  <place place_id="6054">
+    <name>HIDROCARBUROS ALOMAN S.A. DE C.V.</name>
+    <cre_id>PL/3483/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.17785</x>
+      <y>19.08766</y>
+    </location>
+  </place>
+  <place place_id="13358">
+    <name>GASOLINAS DE MICHOACÁN S.A. DE C.V.</name>
+    <cre_id>PL/11286/EXP/ES/2015</cre_id>
+    <location>
+      <x>-101.13</x>
+      <y>19.73364</y>
+    </location>
+  </place>
+  <place place_id="12421">
+    <name>ESTACIÓN MUESTRA 24, S.A. DE C.V.</name>
+    <cre_id>PL/12556/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.6083</x>
+      <y>25.81082</y>
+    </location>
+  </place>
+  <place place_id="9006">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/7430/EXP/ES/2015</cre_id>
+    <location>
+      <x>-101.7249</x>
+      <y>21.13888</y>
+    </location>
+  </place>
+  <place place_id="29873">
+    <name>Servicio Cupula SA de CV</name>
+    <cre_id>PL/25937/EXP/ES/2024</cre_id>
+    <location>
+      <x>-98.87899</x>
+      <y>19.32184</y>
+    </location>
+  </place>
+  <place place_id="2625">
+    <name>SERVICIOS PLAYACAR S.A. DE C.V.</name>
+    <cre_id>PL/1482/EXP/ES/2015</cre_id>
+    <location>
+      <x>-87.07149</x>
+      <y>20.64288</y>
+    </location>
+  </place>
+  <place place_id="2607">
+    <name>SÚPER SERVICIO ARRIETA S.A. DE C.V.</name>
+    <cre_id>PL/1485/EXP/ES/2015</cre_id>
+    <location>
+      <x>-104.6802</x>
+      <y>24.04261</y>
+    </location>
+  </place>
+  <place place_id="7504">
+    <name>SINERGIA DE ENERGÉTICOS S.A. DE C.V.</name>
+    <cre_id>PL/3347/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.29816</x>
+      <y>19.07201</y>
+    </location>
+  </place>
+  <place place_id="11431">
+    <name>EDARSI S.A. DE C.V.</name>
+    <cre_id>PL/10039/EXP/ES/2015</cre_id>
+    <location>
+      <x>-97.77251</x>
+      <y>21.79868</y>
+    </location>
+  </place>
+  <place place_id="7135">
+    <name>GASBO S.A. DE C.V.</name>
+    <cre_id>PL/4061/EXP/ES/2015</cre_id>
+    <location>
+      <x>-109.9059</x>
+      <y>27.51435</y>
+    </location>
+  </place>
+  <place place_id="5934">
+    <name>BELLAS ARTES GASOLINERA SA DE CV</name>
+    <cre_id>PL/4569/EXP/ES/2015</cre_id>
+    <location>
+      <x>-109.924</x>
+      <y>27.49152</y>
+    </location>
+  </place>
+  <place place_id="28498">
+    <name>SERVICIO ISLA BONITA, S.A. DE C.V.</name>
+    <cre_id>PL/24663/EXP/ES/2022</cre_id>
+    <location>
+      <x>-87.47716</x>
+      <y>20.20692</y>
+    </location>
+  </place>
+  <place place_id="23176">
+    <name>SERVICIOS GASOLINEROS DE MÉXICO S.A. DE C.V.</name>
+    <cre_id>PL/20498/EXP/ES/2017</cre_id>
+    <location>
+      <x>-100.8471</x>
+      <y>25.61313</y>
+    </location>
+  </place>
+  <place place_id="8760">
+    <name>Exelco Carburantes, S.A. de C.V.</name>
+    <cre_id>PL/7787/EXP/ES/2015</cre_id>
+    <location>
+      <x>-97.45074</x>
+      <y>20.53797</y>
+    </location>
+  </place>
+  <place place_id="10814">
+    <name>CENTERGAS S. DE R. L. DE C. V.</name>
+    <cre_id>PL/2133/EXP/ES/2015</cre_id>
+    <location>
+      <x>-100.3674</x>
+      <y>20.5913</y>
+    </location>
+  </place>
+  <place place_id="29439">
+    <name>SERVICENTRO DE LEON, S.A. DE C.V.</name>
+    <cre_id>PL/25597/EXP/ES/2024</cre_id>
+    <location>
+      <x>-102.2975</x>
+      <y>21.92021</y>
+    </location>
+  </place>
+  <place place_id="8875">
+    <name>ESTACIÓN MUESTRA 25, S.A. DE C.V.</name>
+    <cre_id>PL/7935/EXP/ES/2015</cre_id>
+    <location>
+      <x>-103.2955</x>
+      <y>21.77681</y>
+    </location>
+  </place>
+  <place place_id="9201">
+    <name>ESTACIÓN MUESTRA 26, S.A. DE C.V.</name>
+    <cre_id>PL/7758/EXP/ES/2015</cre_id>
+    <location>
+      <x>-102.2135</x>
+      <y>19.14062</y>
+    </location>
+  </place>
+  <place place_id="3676">
+    <name>SERVICIO TEMOAYA S.A. DE C.V.</name>
+    <cre_id>PL/1972/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.59919</x>
+      <y>19.45608</y>
+    </location>
+  </place>
+  <place place_id="6430">
+    <name>COMBUSTIBLES E IMAGEN S.A. DE C.V.</name>
+    <cre_id>PL/3738/EXP/ES/2015</cre_id>
+    <location>
+      <x>-89.70186</x>
+      <y>21.27938</y>
+    </location>
+  </place>
+  <place place_id="4118">
+    <name>GASOLINERIA SERVICIO SUCHIAPA S.A. DE C.V.</name>
+    <cre_id>PL/2303/EXP/ES/2015</cre_id>
+    <location>
+      <x>-93.09733</x>
+      <y>16.63122</y>
+    </location>
+  </place>
+  <place place_id="6550">
+    <name>GASOLIENRIA RODJAQ S.A. DE C.V.</name>
+    <cre_id>PL/3243/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.22729</x>
+      <y>19.03497</y>
+    </location>
+  </place>
+  <place place_id="11392">
+    <name>OPERADORA ADCLA S.A. DE C.V.</name>
+    <cre_id>PL/9982/EXP/ES/2015</cre_id>
+    <location>
+      <x>-99.27259</x>
+      <y>19.54499</y>
+    </location>
+  </place>
+  <place place_id="5991">
+    <name>ESTACIÓN MUESTRA 27, S.A. DE C.V.</name>
+    <cre_id>PL/4885/EXP/ES/2015</cre_id>
+    <location>
+      <x>-98.02262</x>
+      <y>20.78167</y>
+    </location>
+  </place>
+</places>

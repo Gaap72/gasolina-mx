@@ -1,0 +1,29 @@
+# Datos crudos descargados y bases locales
+datos/crudos/
+*.db
+*.sqlite
+*.sqlite3
+
+# Sitios generados e histórico local (el histórico oficial vive en la rama datos)
+sitio/
+sitio_demo/
+/historico/
+/rama_datos/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Editor / SO
+.DS_Store
+Thumbs.db

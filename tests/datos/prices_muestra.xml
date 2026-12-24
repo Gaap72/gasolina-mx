@@ -1,0 +1,1348 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<places>
+  <place place_id="9485">
+    <gas_price type="regular">0.01</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+  </place>
+  <place place_id="13390">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">89.89</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="24117">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8891">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.89</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="10821">
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="22866">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.19</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6017">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="11467">
+    <gas_price type="regular">22.9</gas_price>
+    <gas_price type="premium">28.17</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="5334">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.96</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="13702">
+    <gas_price type="regular">24</gas_price>
+    <gas_price type="premium">29.5</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="2352">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="22655">
+    <gas_price type="premium">26.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6548">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="3122">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="22475">
+    <gas_price type="regular">24.54</gas_price>
+    <gas_price type="premium">28.42</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="3592">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="27471">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="7007">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="9429">
+    <gas_price type="regular">24.29</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27.29</gas_price>
+  </place>
+  <place place_id="5145">
+    <gas_price type="regular">24.99</gas_price>
+    <gas_price type="premium">30.39</gas_price>
+    <gas_price type="diesel">28.49</gas_price>
+  </place>
+  <place place_id="4097">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="5909">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+  </place>
+  <place place_id="7150">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="3697">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.49</gas_price>
+  </place>
+  <place place_id="11742">
+    <gas_price type="diesel">26.95</gas_price>
+  </place>
+  <place place_id="4728">
+    <gas_price type="regular">24.69</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="23176">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="7135">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.29</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="9242">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.49</gas_price>
+  </place>
+  <place place_id="3311">
+    <gas_price type="regular">24.99</gas_price>
+    <gas_price type="premium">29.39</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="8829">
+    <gas_price type="regular">23.29</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">26.79</gas_price>
+  </place>
+  <place place_id="9895">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.89</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="4122">
+    <gas_price type="regular">25.19</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="5449">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+  </place>
+  <place place_id="8187">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="10533">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="13454">
+    <gas_price type="regular">23.39</gas_price>
+    <gas_price type="premium">27.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6149">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+  </place>
+  <place place_id="7619">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+  </place>
+  <place place_id="6324">
+    <gas_price type="premium">29.67</gas_price>
+    <gas_price type="diesel">26.85</gas_price>
+  </place>
+  <place place_id="2715">
+    <gas_price type="regular">24.19</gas_price>
+    <gas_price type="premium">28.79</gas_price>
+  </place>
+  <place place_id="25503">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="21481">
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="21141">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="13507">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8875">
+    <gas_price type="regular">24</gas_price>
+    <gas_price type="premium">29</gas_price>
+    <gas_price type="diesel">27.5</gas_price>
+  </place>
+  <place place_id="3517">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+  </place>
+  <place place_id="6204">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+  </place>
+  <place place_id="26316">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.89</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="5482">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="9120">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.35</gas_price>
+  </place>
+  <place place_id="2782">
+    <gas_price type="regular">24.49</gas_price>
+    <gas_price type="premium">29.29</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="13384">
+    <gas_price type="regular">23.98</gas_price>
+    <gas_price type="premium">29.98</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="9178">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="10489">
+    <gas_price type="regular">22.89</gas_price>
+    <gas_price type="premium">27.59</gas_price>
+  </place>
+  <place place_id="8638">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.89</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="5787">
+    <gas_price type="premium">29.49</gas_price>
+  </place>
+  <place place_id="13358">
+    <gas_price type="regular">23.85</gas_price>
+    <gas_price type="premium">29.05</gas_price>
+    <gas_price type="diesel">26.98</gas_price>
+  </place>
+  <place place_id="6550">
+    <gas_price type="regular">23.3</gas_price>
+    <gas_price type="premium">28.41</gas_price>
+  </place>
+  <place place_id="2379">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="9006">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="12915">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.95</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="13387">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.98</gas_price>
+  </place>
+  <place place_id="9842">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="16181">
+    <gas_price type="regular">23.6</gas_price>
+    <gas_price type="premium">27.3</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="15715">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="5521">
+    <gas_price type="premium">28.79</gas_price>
+    <gas_price type="diesel">26.95</gas_price>
+  </place>
+  <place place_id="7143">
+    <gas_price type="regular">24.49</gas_price>
+    <gas_price type="premium">28.49</gas_price>
+  </place>
+  <place place_id="28364">
+    <gas_price type="regular">23.9</gas_price>
+    <gas_price type="premium">27.5</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="12976">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="13872">
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="26051">
+    <gas_price type="regular">23.85</gas_price>
+    <gas_price type="premium">29.09</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="2152">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="2625">
+    <gas_price type="regular">25.39</gas_price>
+    <gas_price type="premium">29.38</gas_price>
+  </place>
+  <place place_id="5288">
+    <gas_price type="regular">24.49</gas_price>
+  </place>
+  <place place_id="7787">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="24168">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.89</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="10351">
+    <gas_price type="premium">28.48</gas_price>
+  </place>
+  <place place_id="30292">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.55</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6476">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+  </place>
+  <place place_id="11085">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="6432">
+    <gas_price type="regular">23.09</gas_price>
+    <gas_price type="premium">26.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="11479">
+    <gas_price type="regular">23.99</gas_price>
+  </place>
+  <place place_id="2807">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="5681">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+  </place>
+  <place place_id="9056">
+    <gas_price type="regular">24.5</gas_price>
+    <gas_price type="premium">29.8</gas_price>
+  </place>
+  <place place_id="4150">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="21057">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="7460">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.69</gas_price>
+  </place>
+  <place place_id="30300">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">29.09</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="10028">
+    <gas_price type="regular">24.29</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6474">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.25</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="2043">
+    <gas_price type="regular">21.39</gas_price>
+    <gas_price type="premium">24.99</gas_price>
+  </place>
+  <place place_id="12882">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="6827">
+    <gas_price type="premium">29.19</gas_price>
+  </place>
+  <place place_id="2417">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="8679">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.19</gas_price>
+  </place>
+  <place place_id="9179">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+  </place>
+  <place place_id="3781">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.29</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="4119">
+    <gas_price type="regular">25.19</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="28486">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="21781">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="13314">
+    <gas_price type="regular">23.98</gas_price>
+    <gas_price type="premium">29.48</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8285">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+  </place>
+  <place place_id="10981">
+    <gas_price type="premium">28.59</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="8516">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.7</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="5964">
+    <gas_price type="regular">23.49</gas_price>
+    <gas_price type="premium">27.89</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="28895">
+    <gas_price type="regular">23.49</gas_price>
+    <gas_price type="premium">28.29</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="20931">
+    <gas_price type="regular">24.99</gas_price>
+    <gas_price type="premium">29.59</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="5942">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8198">
+    <gas_price type="regular">23.89</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="29649">
+    <gas_price type="regular">24</gas_price>
+    <gas_price type="premium">28.09</gas_price>
+  </place>
+  <place place_id="5435">
+    <gas_price type="regular">19.89</gas_price>
+    <gas_price type="premium">24.79</gas_price>
+  </place>
+  <place place_id="14216">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27.99</gas_price>
+  </place>
+  <place place_id="22946">
+    <gas_price type="regular">23.89</gas_price>
+    <gas_price type="premium">28.59</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="7303">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">25.09</gas_price>
+    <gas_price type="diesel">25.39</gas_price>
+  </place>
+  <place place_id="28498">
+    <gas_price type="regular">25.39</gas_price>
+    <gas_price type="premium">29.37</gas_price>
+    <gas_price type="diesel">28.29</gas_price>
+  </place>
+  <place place_id="8826">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.4</gas_price>
+  </place>
+  <place place_id="5095">
+    <gas_price type="regular">19.29</gas_price>
+    <gas_price type="premium">23.49</gas_price>
+  </place>
+  <place place_id="10975">
+    <gas_price type="regular">24.49</gas_price>
+    <gas_price type="premium">28.49</gas_price>
+  </place>
+  <place place_id="11392">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="2984">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8762">
+    <gas_price type="regular">24.19</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="29439">
+    <gas_price type="regular">23.49</gas_price>
+    <gas_price type="premium">28.09</gas_price>
+  </place>
+  <place place_id="6153">
+    <gas_price type="regular">22.99</gas_price>
+    <gas_price type="premium">26.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6100">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="3676">
+    <gas_price type="regular">23.98</gas_price>
+    <gas_price type="premium">27.79</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="5022">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="9892">
+    <gas_price type="regular">24.8</gas_price>
+    <gas_price type="diesel">27.95</gas_price>
+  </place>
+  <place place_id="7595">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.79</gas_price>
+  </place>
+  <place place_id="3326">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.98</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="2593">
+    <gas_price type="regular">25.39</gas_price>
+    <gas_price type="premium">29.38</gas_price>
+    <gas_price type="diesel">28.27</gas_price>
+  </place>
+  <place place_id="28081">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="9009">
+    <gas_price type="regular">24</gas_price>
+    <gas_price type="premium">28.5</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="29873">
+    <gas_price type="regular">23.89</gas_price>
+    <gas_price type="premium">28.05</gas_price>
+  </place>
+  <place place_id="4779">
+    <gas_price type="regular">23.89</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="5349">
+    <gas_price type="regular">19.29</gas_price>
+    <gas_price type="premium">23.49</gas_price>
+  </place>
+  <place place_id="4106">
+    <gas_price type="regular">24.29</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="2169">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="8727">
+    <gas_price type="regular">24.49</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="10665">
+    <gas_price type="regular">18.99</gas_price>
+    <gas_price type="premium">23.49</gas_price>
+    <gas_price type="diesel">25.38</gas_price>
+  </place>
+  <place place_id="11604">
+    <gas_price type="regular">23.69</gas_price>
+    <gas_price type="premium">28.15</gas_price>
+    <gas_price type="diesel">26.95</gas_price>
+  </place>
+  <place place_id="12197">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="3692">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="5015">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.8</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8462">
+    <gas_price type="regular">22.14</gas_price>
+    <gas_price type="premium">27.19</gas_price>
+    <gas_price type="diesel">25.39</gas_price>
+  </place>
+  <place place_id="8998">
+    <gas_price type="regular">23.49</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="24230">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.69</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="5955">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="5131">
+    <gas_price type="regular">24.49</gas_price>
+  </place>
+  <place place_id="8780">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="3164">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+  </place>
+  <place place_id="14330">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.5</gas_price>
+  </place>
+  <place place_id="6707">
+    <gas_price type="regular">23.73</gas_price>
+    <gas_price type="premium">28.23</gas_price>
+  </place>
+  <place place_id="6479">
+    <gas_price type="regular">25.39</gas_price>
+    <gas_price type="premium">29.37</gas_price>
+    <gas_price type="diesel">28.27</gas_price>
+  </place>
+  <place place_id="8664">
+    <gas_price type="regular">23.57</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="10102">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="7239">
+    <gas_price type="regular">25.99</gas_price>
+    <gas_price type="premium">30.24</gas_price>
+    <gas_price type="diesel">29.29</gas_price>
+  </place>
+  <place place_id="24163">
+    <gas_price type="regular">23.9</gas_price>
+    <gas_price type="premium">28.75</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6152">
+    <gas_price type="regular">23.69</gas_price>
+    <gas_price type="premium">28.49</gas_price>
+    <gas_price type="diesel">26.89</gas_price>
+  </place>
+  <place place_id="4579">
+    <gas_price type="regular">23.95</gas_price>
+    <gas_price type="premium">28.73</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="25682">
+    <gas_price type="regular">23.79</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="5665">
+    <gas_price type="regular">24.44</gas_price>
+  </place>
+  <place place_id="28378">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="2549">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="30617">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8341">
+    <gas_price type="regular">23.69</gas_price>
+    <gas_price type="premium">28.9</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="2799">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="8649">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="4623">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="3571">
+    <gas_price type="regular">23.57</gas_price>
+    <gas_price type="premium">29.89</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="8425">
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8752">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="10814">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.79</gas_price>
+  </place>
+  <place place_id="3650">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="11672">
+    <gas_price type="regular">23.89</gas_price>
+    <gas_price type="premium">29.96</gas_price>
+    <gas_price type="diesel">26.88</gas_price>
+  </place>
+  <place place_id="26111">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6775">
+    <gas_price type="premium">27.59</gas_price>
+  </place>
+  <place place_id="2884">
+    <gas_price type="regular">24.19</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">27.19</gas_price>
+  </place>
+  <place place_id="8622">
+    <gas_price type="regular">24.34</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+  </place>
+  <place place_id="4055">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="13699">
+    <gas_price type="regular">22.9</gas_price>
+    <gas_price type="premium">28.5</gas_price>
+  </place>
+  <place place_id="7854">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="23400">
+    <gas_price type="regular">24.49</gas_price>
+  </place>
+  <place place_id="14487">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.89</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8978">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="22440">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+  </place>
+  <place place_id="7203">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="4089">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="27452">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="24779">
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="24112">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.95</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="9198">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="6987">
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="7504">
+    <gas_price type="premium">29.39</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="3463">
+    <gas_price type="premium">29.19</gas_price>
+  </place>
+  <place place_id="7267">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+  </place>
+  <place place_id="23282">
+    <gas_price type="regular">24.49</gas_price>
+    <gas_price type="premium">28.44</gas_price>
+  </place>
+  <place place_id="10043">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="10993">
+    <gas_price type="regular">23.69</gas_price>
+    <gas_price type="premium">28.69</gas_price>
+  </place>
+  <place place_id="3876">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.45</gas_price>
+  </place>
+  <place place_id="5991">
+    <gas_price type="regular">24</gas_price>
+    <gas_price type="diesel">27.5</gas_price>
+  </place>
+  <place place_id="21483">
+    <gas_price type="regular">24.24</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="13197">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="2401">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="26313">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.98</gas_price>
+    <gas_price type="diesel">26.98</gas_price>
+  </place>
+  <place place_id="9739">
+    <gas_price type="regular">23.83</gas_price>
+    <gas_price type="premium">29.83</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="5060">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.59</gas_price>
+  </place>
+  <place place_id="14269">
+    <gas_price type="regular">23.45</gas_price>
+    <gas_price type="premium">28.2</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6302">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="10980">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="21776">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="13123">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="9137">
+    <gas_price type="regular">23.85</gas_price>
+    <gas_price type="premium">28.15</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="4362">
+    <gas_price type="regular">24.61</gas_price>
+    <gas_price type="premium">29.5</gas_price>
+    <gas_price type="diesel">28.49</gas_price>
+  </place>
+  <place place_id="11754">
+    <gas_price type="regular">24.69</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="28423">
+    <gas_price type="regular">24.49</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="12592">
+    <gas_price type="regular">23.95</gas_price>
+  </place>
+  <place place_id="22232">
+    <gas_price type="regular">23.8</gas_price>
+    <gas_price type="premium">29.89</gas_price>
+  </place>
+  <place place_id="28103">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.84</gas_price>
+  </place>
+  <place place_id="2607">
+    <gas_price type="regular">23.68</gas_price>
+    <gas_price type="premium">28.8</gas_price>
+    <gas_price type="diesel">26.96</gas_price>
+  </place>
+  <place place_id="21539">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+  </place>
+  <place place_id="7861">
+    <gas_price type="regular">24.79</gas_price>
+    <gas_price type="diesel">27.79</gas_price>
+  </place>
+  <place place_id="3029">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="8760">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="12421">
+    <gas_price type="premium">28.5</gas_price>
+  </place>
+  <place place_id="3361">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.59</gas_price>
+  </place>
+  <place place_id="4118">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.38</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="14056">
+    <gas_price type="regular">23.09</gas_price>
+    <gas_price type="premium">27.65</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="8033">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.65</gas_price>
+  </place>
+  <place place_id="9050">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="5541">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="8992">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="11560">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="5199">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.29</gas_price>
+  </place>
+  <place place_id="25883">
+    <gas_price type="regular">19.29</gas_price>
+    <gas_price type="premium">25.59</gas_price>
+    <gas_price type="diesel">25.39</gas_price>
+  </place>
+  <place place_id="2703">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.69</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="11567">
+    <gas_price type="regular">23.95</gas_price>
+    <gas_price type="premium">28.85</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="10893">
+    <gas_price type="regular">22.59</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+  </place>
+  <place place_id="3169">
+    <gas_price type="regular">23.99</gas_price>
+  </place>
+  <place place_id="2500">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="3258">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="3891">
+    <gas_price type="regular">23.29</gas_price>
+    <gas_price type="premium">29.2</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="3466">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="8520">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="6054">
+    <gas_price type="regular">23.45</gas_price>
+    <gas_price type="premium">27.98</gas_price>
+    <gas_price type="diesel">26.98</gas_price>
+  </place>
+  <place place_id="9190">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.19</gas_price>
+  </place>
+  <place place_id="8360">
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="10856">
+    <gas_price type="regular">23.98</gas_price>
+    <gas_price type="premium">29.97</gas_price>
+  </place>
+  <place place_id="6823">
+    <gas_price type="regular">23.95</gas_price>
+    <gas_price type="premium">29.39</gas_price>
+  </place>
+  <place place_id="5707">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="9814">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="6398">
+    <gas_price type="regular">24.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="22651">
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="9327">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.95</gas_price>
+    <gas_price type="diesel">26.9</gas_price>
+  </place>
+  <place place_id="7849">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="9839">
+    <gas_price type="regular">24.99</gas_price>
+    <gas_price type="premium">29.29</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="9996">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="3448">
+    <gas_price type="regular">22.97</gas_price>
+    <gas_price type="premium">28.47</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="11199">
+    <gas_price type="premium">28.38</gas_price>
+    <gas_price type="diesel">26.48</gas_price>
+  </place>
+  <place place_id="5934">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="4159">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="26289">
+    <gas_price type="regular">23.48</gas_price>
+    <gas_price type="premium">28.98</gas_price>
+    <gas_price type="diesel">26.98</gas_price>
+  </place>
+  <place place_id="10865">
+    <gas_price type="regular">24.49</gas_price>
+    <gas_price type="premium">28.49</gas_price>
+  </place>
+  <place place_id="11167">
+    <gas_price type="premium">29.49</gas_price>
+  </place>
+  <place place_id="3230">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.29</gas_price>
+  </place>
+  <place place_id="8044">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="9632">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="2975">
+    <gas_price type="regular">23.71</gas_price>
+    <gas_price type="premium">28.66</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="7173">
+    <gas_price type="regular">23.89</gas_price>
+    <gas_price type="premium">27.99</gas_price>
+  </place>
+  <place place_id="4738">
+    <gas_price type="regular">23.6</gas_price>
+    <gas_price type="premium">29.65</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="2370">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="8669">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.89</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="2465">
+    <gas_price type="regular">24.59</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="9110">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="9004">
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="4048">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="3096">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="7988">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+  </place>
+  <place place_id="8123">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.39</gas_price>
+  </place>
+  <place place_id="6695">
+    <gas_price type="regular">23.65</gas_price>
+    <gas_price type="premium">28.39</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="11006">
+    <gas_price type="premium">28.21</gas_price>
+  </place>
+  <place place_id="5875">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="6430">
+    <gas_price type="regular">24.29</gas_price>
+    <gas_price type="premium">28.49</gas_price>
+    <gas_price type="diesel">27.29</gas_price>
+  </place>
+  <place place_id="13139">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="2590">
+    <gas_price type="regular">23.69</gas_price>
+    <gas_price type="premium">28.75</gas_price>
+  </place>
+  <place place_id="9633">
+    <gas_price type="regular">23.98</gas_price>
+    <gas_price type="premium">27.98</gas_price>
+  </place>
+  <place place_id="2502">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.49</gas_price>
+  </place>
+  <place place_id="7871">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.79</gas_price>
+  </place>
+  <place place_id="5401">
+    <gas_price type="regular">23.98</gas_price>
+    <gas_price type="premium">27.93</gas_price>
+  </place>
+  <place place_id="11431">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">27.74</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="22871">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">28.29</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="4467">
+    <gas_price type="premium">30.5</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="9201">
+    <gas_price type="regular">23.9</gas_price>
+    <gas_price type="premium">28.99</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="6219">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.69</gas_price>
+  </place>
+  <place place_id="7414">
+    <gas_price type="premium">27.89</gas_price>
+  </place>
+  <place place_id="6873">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.34</gas_price>
+  </place>
+  <place place_id="28629">
+    <gas_price type="regular">20.99</gas_price>
+    <gas_price type="premium">24.1</gas_price>
+    <gas_price type="diesel">26.07</gas_price>
+  </place>
+  <place place_id="10675">
+    <gas_price type="regular">23.99</gas_price>
+    <gas_price type="premium">29.99</gas_price>
+  </place>
+  <place place_id="29110">
+    <gas_price type="regular">24.39</gas_price>
+    <gas_price type="premium">28.33</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="11703">
+    <gas_price type="regular">22.95</gas_price>
+    <gas_price type="premium">27.9</gas_price>
+  </place>
+  <place place_id="11702">
+    <gas_price type="regular">24.5</gas_price>
+    <gas_price type="premium">30.5</gas_price>
+    <gas_price type="diesel">27</gas_price>
+  </place>
+  <place place_id="11701">
+    <gas_price type="regular">20.15</gas_price>
+    <gas_price type="diesel">26.99</gas_price>
+  </place>
+  <place place_id="11700">
+    <gas_price type="regular">23.58</gas_price>
+    <gas_price type="premium">27.84</gas_price>
+    <gas_price type="diesel">26.95</gas_price>
+  </place>
+  <place place_id="11699">
+    <gas_price type="regular">21.99</gas_price>
+    <gas_price type="premium">27.45</gas_price>
+  </place>
+</places>

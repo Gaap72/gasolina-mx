@@ -1,0 +1,96 @@
+name: ETL diario y publicación
+
+on:
+  schedule:
+    # Todos los días a las 13:00 UTC (07:00 hora de Mérida, UTC-6)
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: gasolina-diario
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  etl:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Clonar repositorio principal
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Preparar rama datos para el histórico
+        run: |
+          set -euo pipefail
+          git fetch origin datos || true
+          if git show-ref --verify --quiet refs/remotes/origin/datos; then
+            git worktree add -B datos rama_datos origin/datos
+          else
+            git worktree add --detach rama_datos
+            git -C rama_datos checkout --orphan datos
+            git -C rama_datos rm -rf --quiet .
+            mkdir -p rama_datos/historico
+            printf "fecha,ciudad,tipo,estaciones,p25,mediana,p75,promedio\n" > rama_datos/historico/resumen.csv
+          fi
+          mkdir -p rama_datos/historico
+          if [ ! -f rama_datos/historico/resumen.csv ]; then
+            printf "fecha,ciudad,tipo,estaciones,p25,mediana,p75,promedio\n" > rama_datos/historico/resumen.csv
+          fi
+
+      - name: Ejecutar pipeline ETL
+        run: |
+          python -m gasolina ejecutar \
+            --historico rama_datos/historico/resumen.csv \
+            --bd datos/gasolina.db \
+            --salida sitio
+
+      - name: Confirmar histórico en rama datos
+        run: |
+          set -euo pipefail
+          cd rama_datos
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add historico/resumen.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar histórico diario de precios"
+            git push origin HEAD:datos
+          else
+            echo "Sin cambios nuevos en historico/resumen.csv"
+          fi
+
+      - name: Subir artefacto de GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: sitio
+
+      - name: Ofrecer la base SQLite del día como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: gasolina-sqlite
+          path: datos/gasolina.db
+          if-no-files-found: error
+          retention-days: 14
+
+  deploy:
+    needs: etl
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Desplegar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

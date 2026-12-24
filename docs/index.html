@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9B%BD%3C/text%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gasolina MX — Precios de combustibles en México</title>
+  <meta name="description" content="Tablero diario de precios de gasolina regular, premium y diésel en México elaborado con datos abiertos de la CRE.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --map-bg: #f1f5f9;
+      --border: #dbe3ec;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --warn-bg: #fef3c7;
+      --warn-border: #d97706;
+      --warn-text: #78350f;
+      --sube: #b91c1c;
+      --baja: #15803d;
+      --grid: #e2e8f0;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+    [data-tema="oscuro"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --map-bg: #0b1120;
+      --border: #263348;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #2dd4bf;
+      --accent-soft: #134e4a;
+      --warn-bg: #451a03;
+      --warn-border: #f59e0b;
+      --warn-text: #fde68a;
+      --sube: #f87171;
+      --baja: #4ade80;
+      --grid: #263348;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    a { color: var(--accent); }
+    .contenedor {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.25rem 1rem 3rem;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.25rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.45rem, 2.5vw, 2rem);
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.2rem;
+      letter-spacing: -0.01em;
+    }
+    h3 { margin: 0; font-size: 1rem; }
+    .subtitulo {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .metadatos-hora {
+      margin: 0.45rem 0 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .controles {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 0.45rem 0.8rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:hover, .btn:focus-visible {
+      border-color: var(--accent);
+      outline: 2px solid transparent;
+    }
+    .btn-activo {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    [data-tema="oscuro"] .btn-activo {
+      color: #0b1120;
+    }
+    .aviso-demo {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      margin-bottom: 1.25rem;
+      font-size: 0.92rem;
+    }
+    .rejilla-kpi {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .tarjeta-kpi, .bloque {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem 1.2rem;
+      box-shadow: var(--shadow);
+    }
+    .bloque { margin-bottom: 1.5rem; }
+    .kpi-cabecera {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .kpi-badge {
+      font-size: 0.78rem;
+      background: var(--surface-alt);
+      color: var(--muted);
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+    }
+    .kpi-precio {
+      margin: 0.5rem 0 0.25rem;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    .kpi-precio small {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .kpi-rango {
+      margin: 0 0 0.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .kpi-deltas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin: 0;
+      padding-top: 0.65rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.83rem;
+    }
+    .kpi-deltas dt { color: var(--muted); }
+    .kpi-deltas dd { margin: 0.15rem 0 0; font-weight: 700; font-size: 0.95rem; }
+    .delta-sube { color: var(--sube); }
+    .delta-baja { color: var(--baja); }
+    .delta-neutro { color: var(--muted); }
+    .kpi-regular { border-top: 4px solid #0f766e; }
+    .kpi-premium { border-top: 4px solid #c2410c; }
+    .kpi-diesel { border-top: 4px solid #4338ca; }
+    .rejilla-dos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .lista-extremos {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .lista-extremos li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .lista-extremos li:last-child { border-bottom: none; }
+    .sub { color: var(--muted); font-size: 0.82rem; }
+    .grafico-svg, .mapa-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .svg-grid { stroke: var(--grid); stroke-width: 1; stroke-dasharray: 3 3; }
+    .svg-eje-linea { stroke: var(--muted); stroke-width: 1; }
+    .svg-eje { fill: var(--muted); font-size: 11px; }
+    .svg-etiqueta-punto { font-size: 12px; font-weight: 600; }
+    .mapa-fondo { fill: var(--map-bg); stroke: var(--border); stroke-width: 1; }
+    .capa-puntos circle { cursor: pointer; stroke: var(--muted); stroke-width: 0.4; }
+    .capa-puntos circle:hover { stroke: var(--text); stroke-width: 1.2; fill-opacity: 1; }
+    .leyenda {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.2rem;
+      margin: 0.75rem 0 0.25rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .leyenda-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .leyenda-item i {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+    .mapa-envoltorio { position: relative; }
+    .tooltip-mapa {
+      position: fixed;
+      pointer-events: none;
+      background: var(--text);
+      color: var(--bg);
+      padding: 0.4rem 0.65rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      max-width: 320px;
+      z-index: 20;
+      box-shadow: var(--shadow);
+      display: none;
+    }
+    .barra-tabla {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+    .tabs { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .tabla-envoltorio { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      padding: 0.55rem 0.65rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      white-space: nowrap;
+    }
+    th { background: var(--surface-alt); font-weight: 600; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .btn-orden {
+      all: unset;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .btn-orden:focus-visible { outline: 2px solid var(--accent); border-radius: 3px; }
+    .indicador-orden { font-size: 0.75rem; color: var(--muted); }
+    .rejilla-calidad {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .calidad-dato {
+      background: var(--surface-alt);
+      padding: 0.75rem 0.9rem;
+      border-radius: 8px;
+    }
+    .calidad-dato strong { display: block; font-size: 1.35rem; }
+    .calidad-dato span { font-size: 0.82rem; color: var(--muted); }
+    .nota-suave {
+      margin: 0.5rem 0 0;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    .nota-ranking {
+      margin: -0.35rem 0 0.6rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    details { margin-top: 0.75rem; }
+    summary { cursor: pointer; font-size: 0.88rem; color: var(--accent); font-weight: 600; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .descargas { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .texto-vacio { text-align: center; color: var(--muted); padding: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <header>
+      <div>
+        <h1 data-i18n="titulo">Precios de gasolina en México</h1>
+        <p class="subtitulo" data-i18n="subtitulo">
+          Medianas nacionales, comparativa por ciudad y control de calidad con datos abiertos de la CRE.
+        </p>
+        <p class="metadatos-hora">
+          <span data-i18n="fecha_generacion">Fecha de generación</span>: <strong>2026-12-24</strong> ·
+          <span data-i18n="actualizado">Actualizado</span>: 2026-12-24 22:53 UTC /
+          2026-12-24 16:53 UTC−6 (<span data-i18n="merida">Mérida</span>)
+        </p>
+      </div>
+      <div class="controles">
+        <button type="button" class="btn" id="btn-idioma" data-i18n-aria="aria_idioma" aria-label="Cambiar idioma">EN</button>
+        <button type="button" class="btn" id="btn-tema" data-i18n-aria="aria_tema" aria-label="Cambiar tema" data-i18n="tema_oscuro">Modo oscuro</button>
+      </div>
+    </header>
+
+    <div class="aviso-demo" role="status"><strong data-i18n="demo_titulo">Modo demostración:</strong> <span data-i18n="demo_texto">tablero generado con una muestra de 300 estaciones de la CRE hasta que el flujo automático publique el conjunto completo.</span></div>
+
+    <section aria-labelledby="sec-nacional">
+      <h2 id="sec-nacional" data-i18n="sec_nacional">Precio mediano nacional</h2>
+      <div class="rejilla-kpi">
+        <article class="tarjeta-kpi kpi-regular"><div class="kpi-cabecera"><h3 data-i18n="comb_regular">Gasolina regular</h3><span class="kpi-badge">273 <span data-i18n="estaciones_min">estaciones</span></span></div><p class="kpi-precio">$23.99 <small>MXN/l</small></p><p class="kpi-rango"><span data-i18n="ric_corto">RIC</span>: $0.40 ($23.99–$24.39) · <span data-i18n="promedio">Promedio</span>: $23.98</p><dl class="kpi-deltas"><div><dt><span data-i18n="cambio_1d">vs día anterior</span></dt><dd class="delta-neutro">—</dd></div><div><dt><span data-i18n="cambio_30d">vs hace 30 días</span></dt><dd class="delta-neutro">—</dd></div></dl></article><article class="tarjeta-kpi kpi-premium"><div class="kpi-cabecera"><h3 data-i18n="comb_premium">Gasolina premium</h3><span class="kpi-badge">273 <span data-i18n="estaciones_min">estaciones</span></span></div><p class="kpi-precio">$28.99 <small>MXN/l</small></p><p class="kpi-rango"><span data-i18n="ric_corto">RIC</span>: $1.59 ($28.39–$29.98) · <span data-i18n="promedio">Promedio</span>: $28.96</p><dl class="kpi-deltas"><div><dt><span data-i18n="cambio_1d">vs día anterior</span></dt><dd class="delta-neutro">—</dd></div><div><dt><span data-i18n="cambio_30d">vs hace 30 días</span></dt><dd class="delta-neutro">—</dd></div></dl></article><article class="tarjeta-kpi kpi-diesel"><div class="kpi-cabecera"><h3 data-i18n="comb_diesel">Diésel</h3><span class="kpi-badge">175 <span data-i18n="estaciones_min">estaciones</span></span></div><p class="kpi-precio">$27.00 <small>MXN/l</small></p><p class="kpi-rango"><span data-i18n="ric_corto">RIC</span>: $0.01 ($26.99–$27.00) · <span data-i18n="promedio">Promedio</span>: $27.02</p><dl class="kpi-deltas"><div><dt><span data-i18n="cambio_1d">vs día anterior</span></dt><dd class="delta-neutro">—</dd></div><div><dt><span data-i18n="cambio_30d">vs hace 30 días</span></dt><dd class="delta-neutro">—</dd></div></dl></article>
+      </div>
+    </section>
+
+    <section class="rejilla-dos" data-i18n-aria="aria_extremos" aria-label="Ciudades con precios extremos">
+      <div class="bloque">
+        <h2 data-i18n="mas_baratas">Ciudades más baratas (regular)</h2>
+        <p class="nota-ranking" data-i18n="nota_ranking">Ciudades con al menos 5 estaciones.</p>
+        <ol class="lista-extremos" id="lista-baratas"><li><span class="extremo-ciudad">Ciudad de México <small class="sub">Ciudad de México</small></span><span class="extremo-valor"><strong>$23.99</strong> <small class="sub">(42)</small></span></li>
+<li><span class="extremo-ciudad">Guadalajara <small class="sub">Jalisco</small></span><span class="extremo-valor"><strong>$23.99</strong> <small class="sub">(48)</small></span></li>
+<li><span class="extremo-ciudad">Monterrey <small class="sub">Nuevo León</small></span><span class="extremo-valor"><strong>$23.99</strong> <small class="sub">(46)</small></span></li>
+<li><span class="extremo-ciudad">Mérida <small class="sub">Yucatán</small></span><span class="extremo-valor"><strong>$24.39</strong> <small class="sub">(44)</small></span></li></ol>
+      </div>
+      <div class="bloque">
+        <h2 data-i18n="mas_caras">Ciudades más caras (regular)</h2>
+        <p class="nota-ranking" data-i18n="nota_ranking">Ciudades con al menos 5 estaciones.</p>
+        <ol class="lista-extremos" id="lista-caras"><li><span class="extremo-ciudad">Mérida <small class="sub">Yucatán</small></span><span class="extremo-valor"><strong>$24.39</strong> <small class="sub">(44)</small></span></li>
+<li><span class="extremo-ciudad">Monterrey <small class="sub">Nuevo León</small></span><span class="extremo-valor"><strong>$23.99</strong> <small class="sub">(46)</small></span></li>
+<li><span class="extremo-ciudad">Guadalajara <small class="sub">Jalisco</small></span><span class="extremo-valor"><strong>$23.99</strong> <small class="sub">(48)</small></span></li>
+<li><span class="extremo-ciudad">Ciudad de México <small class="sub">Ciudad de México</small></span><span class="extremo-valor"><strong>$23.99</strong> <small class="sub">(42)</small></span></li></ol>
+      </div>
+    </section>
+
+    <section class="bloque" aria-labelledby="sec-historico">
+      <h2 id="sec-historico" data-i18n="sec_historico">Evolución histórica nacional</h2>
+      <div class="leyenda" data-i18n-aria="aria_leyenda_comb" aria-label="Leyenda de combustibles">
+        <span class="leyenda-item"><i style="background:#0f766e"></i><span data-i18n="comb_regular">Gasolina regular</span></span>
+        <span class="leyenda-item"><i style="background:#c2410c"></i><span data-i18n="comb_premium">Gasolina premium</span></span>
+        <span class="leyenda-item"><i style="background:#4338ca"></i><span data-i18n="comb_diesel">Diésel</span></span>
+      </div>
+      <svg class="grafico-svg" viewBox="0 0 820 300" role="img" aria-labelledby="titulo-svg-historico desc-svg-historico">
+<title id="titulo-svg-historico" data-i18n="svg_hist_titulo">Evolución histórica del precio mediano nacional</title>
+<desc id="desc-svg-historico" data-i18n-tpl="svg_hist_desc" data-n="1">Serie temporal con 1 fecha(s) para gasolina regular, premium y diésel en pesos mexicanos por litro.</desc>
+<line x1="58" y1="256.0" x2="796" y2="256.0" class="svg-grid"/>
+<text x="48" y="260.0" text-anchor="end" class="svg-eje">$23.00</text>
+<line x1="58" y1="198.5" x2="796" y2="198.5" class="svg-grid"/>
+<text x="48" y="202.5" text-anchor="end" class="svg-eje">$24.75</text>
+<line x1="58" y1="141.0" x2="796" y2="141.0" class="svg-grid"/>
+<text x="48" y="145.0" text-anchor="end" class="svg-eje">$26.50</text>
+<line x1="58" y1="83.5" x2="796" y2="83.5" class="svg-grid"/>
+<text x="48" y="87.5" text-anchor="end" class="svg-eje">$28.25</text>
+<line x1="58" y1="26.0" x2="796" y2="26.0" class="svg-grid"/>
+<text x="48" y="30.0" text-anchor="end" class="svg-eje">$30.00</text>
+<line x1="427.0" y1="256" x2="427.0" y2="261" class="svg-eje-linea"/>
+<text x="427.0" y="286" text-anchor="middle" class="svg-eje">2026-12-24</text>
+<circle cx="427.0" cy="223.5" r="5.5" fill="#0f766e" class="svg-punto"><title data-hist-tipo="regular" data-hist-fecha="2026-12-24" data-hist-val="23.99">Regular · 2026-12-24: $23.99 MXN/l</title></circle>
+<text x="439.0" y="227.5" class="svg-etiqueta-punto" fill="#0f766e" data-punto-tipo="regular" data-punto-val="23.99">Regular: $23.99</text>
+<circle cx="427.0" cy="59.2" r="5.5" fill="#c2410c" class="svg-punto"><title data-hist-tipo="premium" data-hist-fecha="2026-12-24" data-hist-val="28.99">Premium · 2026-12-24: $28.99 MXN/l</title></circle>
+<text x="439.0" y="63.2" class="svg-etiqueta-punto" fill="#c2410c" data-punto-tipo="premium" data-punto-val="28.99">Premium: $28.99</text>
+<circle cx="427.0" cy="124.6" r="5.5" fill="#4338ca" class="svg-punto"><title data-hist-tipo="diesel" data-hist-fecha="2026-12-24" data-hist-val="27.00">Diésel · 2026-12-24: $27.00 MXN/l</title></circle>
+<text x="439.0" y="128.6" class="svg-etiqueta-punto" fill="#4338ca" data-punto-tipo="diesel" data-punto-val="27.00">Diésel: $27.00</text>
+</svg>
+      <p class="nota-suave" data-i18n="nota_un_dia">Actualmente hay un único día en el histórico; la gráfica mostrará la tendencia conforme se acumulen las ejecuciones diarias.</p>
+      <details>
+        <summary data-i18n="ver_tabla_historico">Ver tabla de evolución histórica</summary>
+        <div class="tabla-envoltorio">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="col_fecha">Fecha</th>
+                <th scope="col" class="num" data-i18n="tab_regular">Regular</th>
+                <th scope="col" class="num" data-i18n="tab_premium">Premium</th>
+                <th scope="col" class="num" data-i18n="tab_diesel">Diésel</th>
+              </tr>
+            </thead>
+            <tbody><tr><td>2026-12-24</td><td class="num">$23.99</td><td class="num">$28.99</td><td class="num">$27.00</td></tr></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <section class="bloque" aria-labelledby="sec-mapa">
+      <h2 id="sec-mapa" data-i18n="sec_mapa">Mapa de estaciones por precio de regular</h2>
+      <p class="nota-suave" data-i18n="nota_mapa">
+        Cada punto representa una estación en sus coordenadas reportadas. Pasa el cursor sobre un punto para consultar ciudad y precios.
+      </p>
+      <div class="leyenda" data-i18n-aria="aria_leyenda_mapa" aria-label="Escala de precios del mapa"><span class="leyenda-item"><i style="background:#1b3b6f"></i>$18.99 – $23.79</span><span class="leyenda-item"><i style="background:#216699"></i>$23.80 – $23.99</span><span class="leyenda-item"><i style="background:#73bf57"></i>$24.00 – $24.49</span><span class="leyenda-item"><i style="background:#e0c224"></i>$24.50 – $25.99</span><span class="leyenda-item"><i style="background:#64748b"></i><span data-i18n="ley_sin_regular">Sin precio regular</span></span></div>
+      <div class="mapa-envoltorio">
+        <svg id="mapa-svg" class="mapa-svg" viewBox="-24 0 784 505" role="img" aria-labelledby="titulo-svg-mapa desc-svg-mapa">
+<title id="titulo-svg-mapa" data-i18n="svg_mapa_titulo">Mapa de estaciones de servicio en México</title>
+<desc id="desc-svg-mapa" data-i18n-tpl="svg_mapa_desc" data-n="300">Distribución geográfica de 300 estaciones válidas coloreadas según el precio de gasolina regular.</desc>
+<rect x="28" y="28" width="704.0" height="448.8" rx="8" class="mapa-fondo"/>
+<line x1="125.5" y1="28" x2="125.5" y2="476.8" class="svg-grid"/>
+<text x="125.5" y="497" text-anchor="middle" class="svg-eje" data-lon="114">114°O</text>
+<line x1="255.4" y1="28" x2="255.4" y2="476.8" class="svg-grid"/>
+<text x="255.4" y="497" text-anchor="middle" class="svg-eje" data-lon="108">108°O</text>
+<line x1="385.4" y1="28" x2="385.4" y2="476.8" class="svg-grid"/>
+<text x="385.4" y="497" text-anchor="middle" class="svg-eje" data-lon="102">102°O</text>
+<line x1="515.4" y1="28" x2="515.4" y2="476.8" class="svg-grid"/>
+<text x="515.4" y="497" text-anchor="middle" class="svg-eje" data-lon="96">96°O</text>
+<line x1="645.4" y1="28" x2="645.4" y2="476.8" class="svg-grid"/>
+<text x="645.4" y="497" text-anchor="middle" class="svg-eje" data-lon="90">90°O</text>
+<line x1="28" y1="429.6" x2="732.0" y2="429.6" class="svg-grid"/>
+<text x="22" y="432.6" text-anchor="end" class="svg-eje">16°N</text>
+<line x1="28" y1="335.1" x2="732.0" y2="335.1" class="svg-grid"/>
+<text x="22" y="338.1" text-anchor="end" class="svg-eje">20°N</text>
+<line x1="28" y1="240.6" x2="732.0" y2="240.6" class="svg-grid"/>
+<text x="22" y="243.6" text-anchor="end" class="svg-eje">24°N</text>
+<line x1="28" y1="146.1" x2="732.0" y2="146.1" class="svg-grid"/>
+<text x="22" y="149.1" text-anchor="end" class="svg-eje">28°N</text>
+<line x1="28" y1="51.6" x2="732.0" y2="51.6" class="svg-grid"/>
+<text x="22" y="54.6" text-anchor="end" class="svg-eje">32°N</text>
+<g class="capa-puntos" fill="#1b3b6f" fill-opacity="0.82">
+<circle cx="447.9" cy="349.3" r="3.0" data-c="3" data-p="22.89,27.59,"/>
+<circle cx="290.6" cy="58.2" r="3.0" data-c="4" data-p="18.99,23.49,25.38"/>
+<circle cx="447.4" cy="348.1" r="3.0" data-c="3" data-p="22.59,27.99,"/>
+<circle cx="421.3" cy="199.9" r="3.0" data-c="2" data-p="23.69,28.69,"/>
+<circle cx="467.1" cy="357.3" r="3.0" data-c="7" data-p="22.90,28.17,26.99"/>
+<circle cx="452.3" cy="345.5" r="3.0" data-c="6" data-p="23.69,28.15,26.95"/>
+<circle cx="655.5" cy="312.9" r="3.0" data-c="0" data-p="23.39,27.39,27.00"/>
+<circle cx="93.8" cy="37.1" r="3.0" data-c="10" data-p="22.90,28.50,"/>
+<circle cx="456.5" cy="333.1" r="3.0" data-c="11" data-p="23.09,27.65,26.99"/>
+<circle cx="380.8" cy="383.0" r="3.0" data-c="6" data-p="23.45,28.20,27.00"/>
+<circle cx="651.1" cy="314.0" r="3.0" data-c="0" data-p="23.60,27.30,27.00"/>
+<circle cx="465.6" cy="192.4" r="3.0" data-c="12" data-p="21.39,24.99,"/>
+<circle cx="356.4" cy="319.7" r="3.0" data-c="1" data-p="23.79,28.99,"/>
+<circle cx="289.7" cy="60.4" r="3.0" data-c="4" data-p="19.29,25.59,25.39"/>
+<circle cx="446.3" cy="347.3" r="3.0" data-c="3" data-p="23.69,28.75,"/>
+<circle cx="327.4" cy="239.6" r="3.0" data-c="14" data-p="23.68,28.80,26.96"/>
+<circle cx="355.1" cy="320.2" r="3.0" data-c="1" data-p="23.48,28.98,26.98"/>
+<circle cx="416.5" cy="129.0" r="3.0" data-c="6" data-p="20.99,24.10,26.07"/>
+<circle cx="355.5" cy="321.0" r="3.0" data-c="1" data-p="23.49,28.29,26.99"/>
+<circle cx="379.0" cy="289.7" r="3.0" data-c="15" data-p="23.49,28.09,"/>
+<circle cx="447.2" cy="347.5" r="3.0" data-c="3" data-p="23.71,28.66,26.99"/>
+<circle cx="449.2" cy="348.9" r="3.0" data-c="3" data-p="22.97,28.47,26.99"/>
+<circle cx="356.6" cy="320.1" r="3.0" data-c="1" data-p="23.57,29.89,26.99"/>
+<circle cx="356.5" cy="321.1" r="3.0" data-c="1" data-p="23.29,29.20,26.99"/>
+<circle cx="356.8" cy="321.1" r="3.0" data-c="1" data-p="23.60,29.65,26.99"/>
+<circle cx="289.7" cy="58.2" r="3.0" data-c="4" data-p="19.29,23.49,"/>
+<circle cx="290.2" cy="61.7" r="3.0" data-c="4" data-p="19.29,23.49,"/>
+<circle cx="465.5" cy="191.7" r="3.0" data-c="12" data-p="19.89,24.79,"/>
+<circle cx="443.0" cy="336.6" r="3.0" data-c="6" data-p="23.49,27.89,26.99"/>
+<circle cx="468.2" cy="356.6" r="3.0" data-c="7" data-p="23.45,27.98,26.98"/>
+<circle cx="164.8" cy="81.1" r="3.0" data-c="6" data-p="23.69,28.49,26.89"/>
+<circle cx="652.7" cy="312.4" r="3.0" data-c="0" data-p="22.99,26.99,27.00"/>
+<circle cx="653.6" cy="313.5" r="3.0" data-c="0" data-p="23.09,26.99,27.00"/>
+<circle cx="467.1" cy="357.9" r="3.0" data-c="7" data-p="23.30,28.41,"/>
+<circle cx="445.9" cy="345.9" r="3.0" data-c="3" data-p="23.65,28.39,26.99"/>
+<circle cx="448.3" cy="350.3" r="3.0" data-c="3" data-p="23.73,28.23,"/>
+<circle cx="356.9" cy="318.4" r="3.0" data-c="1" data-p="23.69,28.90,26.99"/>
+<circle cx="96.1" cy="36.2" r="3.0" data-c="10" data-p="22.14,27.19,25.39"/>
+<circle cx="449.5" cy="349.9" r="3.0" data-c="3" data-p="23.57,,26.99"/>
+<circle cx="444.9" cy="349.7" r="3.0" data-c="3" data-p="23.29,28.39,26.79"/>
+<circle cx="354.4" cy="320.7" r="3.0" data-c="1" data-p="23.49,,26.99"/>
+</g>
+<g class="capa-puntos" fill="#216699" fill-opacity="0.82">
+<circle cx="354.4" cy="317.6" r="3.0" data-c="1" data-p="23.99,28.99,"/>
+<circle cx="357.2" cy="319.9" r="3.0" data-c="1" data-p="23.99,29.99,"/>
+<circle cx="418.9" cy="200.5" r="3.0" data-c="2" data-p="23.99,29.99,"/>
+<circle cx="420.8" cy="321.1" r="3.0" data-c="5" data-p="23.99,28.79,"/>
+<circle cx="355.6" cy="318.8" r="3.0" data-c="1" data-p="23.98,29.97,"/>
+<circle cx="354.7" cy="320.6" r="3.0" data-c="1" data-p="23.99,29.99,"/>
+<circle cx="446.4" cy="348.9" r="3.0" data-c="3" data-p="23.99,28.99,"/>
+<circle cx="444.5" cy="345.8" r="3.0" data-c="6" data-p="23.99,28.99,27.00"/>
+<circle cx="477.0" cy="292.6" r="3.0" data-c="6" data-p="23.99,27.74,27.00"/>
+<circle cx="447.1" cy="348.0" r="3.0" data-c="3" data-p="23.99,,"/>
+<circle cx="353.9" cy="318.8" r="3.0" data-c="1" data-p="23.99,29.99,26.99"/>
+<circle cx="277.0" cy="127.8" r="3.0" data-c="6" data-p="23.95,28.85,27.00"/>
+<circle cx="447.4" cy="246.0" r="3.0" data-c="8" data-p="23.89,29.96,26.88"/>
+<circle cx="424.6" cy="201.6" r="3.0" data-c="2" data-p="23.95,,"/>
+<circle cx="445.7" cy="350.9" r="3.0" data-c="3" data-p="23.99,29.99,"/>
+<circle cx="421.9" cy="368.8" r="3.0" data-c="6" data-p="23.99,29.95,27.00"/>
+<circle cx="358.4" cy="320.2" r="3.0" data-c="1" data-p="23.99,28.99,26.99"/>
+<circle cx="423.1" cy="199.8" r="3.0" data-c="2" data-p="23.99,29.99,27.00"/>
+<circle cx="445.6" cy="347.6" r="3.0" data-c="3" data-p="23.99,,26.99"/>
+<circle cx="348.6" cy="319.0" r="3.0" data-c="6" data-p="23.98,29.48,27.00"/>
+<circle cx="404.3" cy="341.4" r="3.0" data-c="9" data-p="23.85,29.05,26.98"/>
+<circle cx="357.1" cy="319.4" r="3.0" data-c="1" data-p="23.98,29.98,26.99"/>
+<circle cx="357.6" cy="319.2" r="3.0" data-c="1" data-p="23.99,29.98,"/>
+<circle cx="240.7" cy="198.8" r="3.0" data-c="6" data-p="23.99,,27.00"/>
+<circle cx="421.3" cy="200.0" r="3.0" data-c="2" data-p="23.99,29.99,27.00"/>
+<circle cx="353.7" cy="203.8" r="3.0" data-c="6" data-p="23.99,29.99,27.99"/>
+<circle cx="355.8" cy="319.4" r="3.0" data-c="1" data-p="23.99,29.50,"/>
+<circle cx="423.0" cy="200.2" r="3.0" data-c="2" data-p="23.99,29.89,27.00"/>
+<circle cx="354.4" cy="317.8" r="3.0" data-c="1" data-p="23.99,28.99,26.99"/>
+<circle cx="422.4" cy="198.8" r="3.0" data-c="2" data-p="23.99,29.99,27.00"/>
+<circle cx="654.4" cy="312.8" r="3.0" data-c="0" data-p="23.99,27.99,"/>
+<circle cx="354.7" cy="319.9" r="3.0" data-c="1" data-p="23.99,29.99,26.99"/>
+<circle cx="357.0" cy="319.7" r="3.0" data-c="1" data-p="23.80,29.89,"/>
+<circle cx="575.6" cy="373.1" r="3.0" data-c="6" data-p="23.99,28.19,27.00"/>
+<circle cx="651.7" cy="312.0" r="3.0" data-c="0" data-p="23.99,28.29,27.00"/>
+<circle cx="412.0" cy="320.2" r="3.0" data-c="6" data-p="23.89,28.59,26.99"/>
+<circle cx="354.7" cy="318.8" r="3.0" data-c="1" data-p="23.99,29.99,26.99"/>
+<circle cx="354.2" cy="317.0" r="3.0" data-c="1" data-p="23.99,28.95,26.99"/>
+<circle cx="420.3" cy="311.4" r="3.0" data-c="6" data-p="23.99,29.99,27.00"/>
+<circle cx="432.5" cy="318.4" r="3.0" data-c="6" data-p="23.90,28.75,27.00"/>
+<circle cx="449.9" cy="343.7" r="3.0" data-c="6" data-p="23.99,28.89,27.00"/>
+<circle cx="356.2" cy="321.5" r="3.0" data-c="1" data-p="23.99,29.69,26.99"/>
+<circle cx="59.5" cy="39.3" r="3.0" data-c="13" data-p="23.99,29.49,"/>
+<circle cx="444.4" cy="349.5" r="3.0" data-c="6" data-p="23.99,29.99,27.00"/>
+<circle cx="492.8" cy="333.2" r="3.0" data-c="6" data-p="23.85,29.09,27.00"/>
+<circle cx="423.2" cy="321.4" r="3.0" data-c="5" data-p="23.99,28.98,26.98"/>
+<circle cx="357.4" cy="318.9" r="3.0" data-c="1" data-p="23.99,28.89,27.00"/>
+<circle cx="447.2" cy="350.4" r="3.0" data-c="3" data-p="23.99,28.69,27.00"/>
+<circle cx="446.4" cy="348.2" r="3.0" data-c="3" data-p="23.99,,26.99"/>
+<circle cx="448.5" cy="348.2" r="3.0" data-c="3" data-p="23.99,,27.00"/>
+<circle cx="423.4" cy="203.1" r="3.0" data-c="2" data-p="23.99,29.84,"/>
+<circle cx="651.0" cy="314.0" r="3.0" data-c="0" data-p="23.90,27.50,27.00"/>
+<circle cx="446.9" cy="348.5" r="3.0" data-c="3" data-p="23.99,28.99,"/>
+<circle cx="455.1" cy="337.4" r="3.0" data-c="6" data-p="23.99,27.99,26.99"/>
+<circle cx="353.3" cy="318.1" r="3.0" data-c="1" data-p="23.99,29.49,27.00"/>
+<circle cx="453.0" cy="351.1" r="3.0" data-c="6" data-p="23.89,28.05,"/>
+<circle cx="377.0" cy="345.7" r="3.0" data-c="6" data-p="23.99,29.55,27.00"/>
+<circle cx="629.6" cy="368.0" r="3.0" data-c="6" data-p="23.99,,27.00"/>
+<circle cx="393.1" cy="308.8" r="3.0" data-c="16" data-p="23.99,29.99,27.00"/>
+<circle cx="356.3" cy="319.3" r="3.0" data-c="1" data-p="23.99,29.99,"/>
+<circle cx="357.6" cy="319.9" r="3.0" data-c="1" data-p="23.99,29.49,"/>
+<circle cx="446.4" cy="345.8" r="3.0" data-c="3" data-p="23.99,,"/>
+<circle cx="447.3" cy="347.1" r="3.0" data-c="3" data-p="23.99,29.29,"/>
+<circle cx="354.4" cy="320.2" r="3.0" data-c="1" data-p="23.99,29.99,"/>
+<circle cx="354.7" cy="318.9" r="3.0" data-c="1" data-p="23.99,29.98,27.00"/>
+<circle cx="446.5" cy="350.0" r="3.0" data-c="3" data-p="23.99,29.59,"/>
+<circle cx="353.8" cy="319.7" r="3.0" data-c="1" data-p="23.99,28.99,"/>
+<circle cx="355.5" cy="318.2" r="3.0" data-c="1" data-p="23.99,29.49,"/>
+<circle cx="356.4" cy="317.0" r="3.0" data-c="1" data-p="23.99,28.99,26.99"/>
+<circle cx="446.6" cy="350.7" r="3.0" data-c="3" data-p="23.99,29.99,"/>
+<circle cx="437.4" cy="347.9" r="3.0" data-c="6" data-p="23.98,27.79,26.99"/>
+<circle cx="445.5" cy="347.0" r="3.0" data-c="3" data-p="23.99,28.49,"/>
+<circle cx="447.0" cy="366.9" r="3.0" data-c="6" data-p="23.99,29.29,26.99"/>
+<circle cx="412.9" cy="334.2" r="3.0" data-c="6" data-p="23.99,28.45,"/>
+<circle cx="357.6" cy="321.8" r="3.0" data-c="1" data-p="23.99,29.49,27.00"/>
+<circle cx="445.5" cy="346.3" r="3.0" data-c="3" data-p="23.99,29.99,"/>
+<circle cx="420.6" cy="199.6" r="3.0" data-c="2" data-p="23.99,28.99,"/>
+<circle cx="578.3" cy="414.6" r="3.0" data-c="17" data-p="23.99,28.38,27.00"/>
+<circle cx="446.3" cy="349.8" r="3.0" data-c="3" data-p="23.99,29.99,27.00"/>
+<circle cx="447.0" cy="348.2" r="3.0" data-c="3" data-p="23.95,28.73,26.99"/>
+<circle cx="360.3" cy="321.6" r="3.0" data-c="6" data-p="23.99,29.49,27.00"/>
+<circle cx="355.7" cy="321.3" r="3.0" data-c="1" data-p="23.89,28.99,26.99"/>
+<circle cx="379.4" cy="296.2" r="3.0" data-c="6" data-p="23.99,29.80,27.00"/>
+<circle cx="448.0" cy="349.7" r="3.0" data-c="3" data-p="23.99,28.99,"/>
+<circle cx="446.8" cy="247.2" r="3.0" data-c="8" data-p="23.99,28.59,"/>
+<circle cx="653.1" cy="310.7" r="3.0" data-c="0" data-p="23.99,28.29,"/>
+<circle cx="582.8" cy="442.4" r="3.0" data-c="6" data-p="23.99,29.96,27.00"/>
+<circle cx="655.1" cy="312.3" r="3.0" data-c="0" data-p="23.98,27.93,"/>
+<circle cx="654.3" cy="311.3" r="3.0" data-c="0" data-p="23.99,28.34,"/>
+<circle cx="356.4" cy="317.1" r="3.0" data-c="1" data-p="23.99,29.99,27.00"/>
+<circle cx="653.8" cy="311.9" r="3.0" data-c="0" data-p="23.99,27.99,"/>
+<circle cx="446.4" cy="346.8" r="3.0" data-c="3" data-p="23.99,28.99,27.00"/>
+<circle cx="356.9" cy="318.0" r="3.0" data-c="1" data-p="23.99,29.49,26.99"/>
+<circle cx="213.8" cy="158.1" r="3.0" data-c="6" data-p="23.99,28.99,27.00"/>
+<circle cx="463.1" cy="351.8" r="3.0" data-c="6" data-p="23.99,27.99,"/>
+<circle cx="191.4" cy="121.0" r="3.0" data-c="18" data-p="23.99,29.69,"/>
+<circle cx="372.2" cy="269.6" r="3.0" data-c="19" data-p="23.99,29.25,27.00"/>
+<circle cx="562.7" cy="381.6" r="3.0" data-c="6" data-p="23.99,,27.00"/>
+<circle cx="422.1" cy="198.8" r="3.0" data-c="2" data-p="23.95,29.39,"/>
+<circle cx="467.1" cy="302.8" r="3.0" data-c="6" data-p="23.99,27.99,27.00"/>
+<circle cx="214.2" cy="157.6" r="3.0" data-c="6" data-p="23.99,29.29,27.00"/>
+<circle cx="60.2" cy="39.4" r="3.0" data-c="13" data-p="23.89,27.99,"/>
+<circle cx="449.7" cy="349.7" r="3.0" data-c="3" data-p="23.99,25.09,25.39"/>
+<circle cx="355.9" cy="319.3" r="3.0" data-c="1" data-p="23.99,29.69,"/>
+<circle cx="422.2" cy="202.0" r="3.0" data-c="2" data-p="23.99,29.79,"/>
+<circle cx="447.4" cy="349.1" r="3.0" data-c="3" data-p="23.99,29.49,"/>
+<circle cx="446.6" cy="349.2" r="3.0" data-c="3" data-p="23.99,28.99,"/>
+<circle cx="449.7" cy="350.6" r="3.0" data-c="3" data-p="23.99,28.99,26.99"/>
+<circle cx="421.9" cy="200.3" r="3.0" data-c="2" data-p="23.99,29.99,"/>
+<circle cx="445.2" cy="347.7" r="3.0" data-c="3" data-p="23.99,29.79,"/>
+<circle cx="446.3" cy="350.5" r="3.0" data-c="3" data-p="23.99,28.99,"/>
+<circle cx="357.0" cy="318.7" r="3.0" data-c="1" data-p="23.99,29.65,"/>
+<circle cx="424.5" cy="201.3" r="3.0" data-c="2" data-p="23.99,29.99,27.00"/>
+<circle cx="368.6" cy="315.8" r="3.0" data-c="6" data-p="23.99,29.39,"/>
+<circle cx="447.5" cy="349.5" r="3.0" data-c="3" data-p="23.99,28.99,"/>
+<circle cx="446.5" cy="349.4" r="3.0" data-c="3" data-p="23.89,,26.99"/>
+<circle cx="421.5" cy="200.3" r="3.0" data-c="2" data-p="23.99,27.99,"/>
+<circle cx="356.2" cy="317.7" r="3.0" data-c="1" data-p="23.99,29.70,26.99"/>
+<circle cx="447.6" cy="348.7" r="3.0" data-c="3" data-p="23.99,28.99,26.99"/>
+<circle cx="424.5" cy="201.0" r="3.0" data-c="2" data-p="23.99,29.89,27.00"/>
+<circle cx="423.0" cy="202.8" r="3.0" data-c="2" data-p="23.99,29.99,"/>
+<circle cx="424.3" cy="201.5" r="3.0" data-c="2" data-p="23.99,29.89,27.00"/>
+<circle cx="451.8" cy="362.1" r="3.0" data-c="6" data-p="23.99,28.19,"/>
+<circle cx="484.0" cy="322.4" r="3.0" data-c="6" data-p="23.99,28.99,"/>
+<circle cx="356.1" cy="319.8" r="3.0" data-c="1" data-p="23.99,,27.00"/>
+<circle cx="507.1" cy="350.0" r="3.0" data-c="6" data-p="23.99,28.40,"/>
+<circle cx="356.1" cy="322.1" r="3.0" data-c="1" data-p="23.99,29.89,27.00"/>
+<circle cx="424.2" cy="199.6" r="3.0" data-c="2" data-p="23.99,29.99,"/>
+<circle cx="421.1" cy="200.1" r="3.0" data-c="2" data-p="23.99,29.99,"/>
+<circle cx="391.4" cy="308.2" r="3.0" data-c="16" data-p="23.99,29.99,27.00"/>
+<circle cx="421.6" cy="200.7" r="3.0" data-c="2" data-p="23.99,29.99,27.00"/>
+<circle cx="420.8" cy="198.8" r="3.0" data-c="2" data-p="23.99,29.99,27.00"/>
+<circle cx="476.9" cy="359.8" r="3.0" data-c="6" data-p="23.85,28.15,27.00"/>
+<circle cx="419.1" cy="200.8" r="3.0" data-c="2" data-p="23.99,29.99,"/>
+<circle cx="633.9" cy="338.6" r="3.0" data-c="21" data-p="23.99,27.99,"/>
+<circle cx="354.3" cy="204.4" r="3.0" data-c="6" data-p="23.99,29.19,"/>
+<circle cx="423.0" cy="200.8" r="3.0" data-c="2" data-p="23.99,29.99,"/>
+<circle cx="380.8" cy="355.4" r="3.0" data-c="6" data-p="23.90,28.99,27.00"/>
+<circle cx="446.9" cy="246.6" r="3.0" data-c="8" data-p="23.99,27.49,"/>
+<circle cx="447.3" cy="350.7" r="3.0" data-c="3" data-p="23.99,27.95,26.90"/>
+<circle cx="420.1" cy="198.9" r="3.0" data-c="2" data-p="23.99,29.99,"/>
+<circle cx="354.3" cy="319.5" r="3.0" data-c="1" data-p="23.98,27.98,"/>
+<circle cx="357.9" cy="320.5" r="3.0" data-c="1" data-p="23.83,29.83,27.00"/>
+<circle cx="422.3" cy="200.5" r="3.0" data-c="2" data-p="23.99,29.99,"/>
+<circle cx="424.6" cy="201.0" r="3.0" data-c="2" data-p="23.99,29.99,27.00"/>
+<circle cx="420.1" cy="199.1" r="3.0" data-c="2" data-p="23.99,29.89,27.00"/>
+<circle cx="424.8" cy="200.2" r="3.0" data-c="2" data-p="23.99,29.99,27.00"/>
+</g>
+<g class="capa-puntos" fill="#73bf57" fill-opacity="0.82">
+<circle cx="654.6" cy="312.7" r="3.0" data-c="0" data-p="24.29,27.99,27.00"/>
+<circle cx="654.3" cy="311.2" r="3.0" data-c="0" data-p="24.49,28.49,"/>
+<circle cx="653.0" cy="310.7" r="3.0" data-c="0" data-p="24.49,28.49,"/>
+<circle cx="506.1" cy="399.0" r="3.0" data-c="6" data-p="24.00,29.50,27.00"/>
+<circle cx="654.4" cy="313.2" r="3.0" data-c="0" data-p="24.39,28.39,27.00"/>
+<circle cx="357.4" cy="319.7" r="3.0" data-c="1" data-p="24.24,29.49,27.00"/>
+<circle cx="654.7" cy="310.8" r="3.0" data-c="0" data-p="24.39,28.39,27.00"/>
+<circle cx="652.2" cy="311.4" r="3.0" data-c="0" data-p="24.39,28.39,27.00"/>
+<circle cx="654.7" cy="310.7" r="3.0" data-c="0" data-p="24.39,28.34,"/>
+<circle cx="654.7" cy="311.0" r="3.0" data-c="0" data-p="24.49,28.44,"/>
+<circle cx="652.1" cy="311.5" r="3.0" data-c="0" data-p="24.49,,"/>
+<circle cx="653.1" cy="309.8" r="3.0" data-c="0" data-p="24.39,28.39,27.00"/>
+<circle cx="654.9" cy="311.6" r="3.0" data-c="0" data-p="24.39,28.39,27.00"/>
+<circle cx="446.6" cy="348.4" r="3.0" data-c="3" data-p="24.19,28.79,"/>
+<circle cx="653.0" cy="309.6" r="3.0" data-c="0" data-p="24.39,28.39,27.00"/>
+<circle cx="449.2" cy="347.0" r="3.0" data-c="3" data-p="24.49,29.29,27.00"/>
+<circle cx="398.4" cy="172.5" r="3.0" data-c="6" data-p="24.49,29.99,27.00"/>
+<circle cx="447.0" cy="347.7" r="3.0" data-c="3" data-p="24.19,28.99,27.19"/>
+<circle cx="652.0" cy="312.3" r="3.0" data-c="0" data-p="24.39,28.33,27.00"/>
+<circle cx="651.9" cy="311.5" r="3.0" data-c="0" data-p="24.00,28.09,"/>
+<circle cx="422.8" cy="319.4" r="3.0" data-c="5" data-p="24.39,29.09,26.99"/>
+<circle cx="397.6" cy="172.1" r="3.0" data-c="6" data-p="24.29,29.99,"/>
+<circle cx="654.0" cy="312.5" r="3.0" data-c="0" data-p="24.49,,"/>
+<circle cx="653.5" cy="311.5" r="3.0" data-c="0" data-p="24.49,,"/>
+<circle cx="653.3" cy="311.0" r="3.0" data-c="0" data-p="24.44,,"/>
+<circle cx="653.6" cy="312.9" r="3.0" data-c="0" data-p="24.39,28.39,"/>
+<circle cx="653.0" cy="312.8" r="3.0" data-c="0" data-p="24.39,28.39,27.00"/>
+<circle cx="652.4" cy="311.5" r="3.0" data-c="0" data-p="24.39,28.34,27.00"/>
+<circle cx="471.6" cy="316.6" r="3.0" data-c="6" data-p="24.00,,27.50"/>
+<circle cx="654.2" cy="312.9" r="3.0" data-c="0" data-p="24.39,28.34,27.00"/>
+<circle cx="653.2" cy="312.7" r="3.0" data-c="0" data-p="24.39,28.34,"/>
+<circle cx="652.6" cy="311.5" r="3.0" data-c="0" data-p="24.39,28.34,27.00"/>
+<circle cx="651.8" cy="304.8" r="3.0" data-c="6" data-p="24.29,28.49,27.29"/>
+<circle cx="653.4" cy="312.2" r="3.0" data-c="0" data-p="24.39,28.39,"/>
+<circle cx="653.4" cy="311.5" r="3.0" data-c="0" data-p="24.39,28.34,"/>
+<circle cx="655.0" cy="311.9" r="3.0" data-c="0" data-p="24.49,28.49,"/>
+<circle cx="653.1" cy="310.1" r="3.0" data-c="0" data-p="24.39,28.39,27.00"/>
+<circle cx="653.0" cy="310.4" r="3.0" data-c="0" data-p="24.39,28.34,27.00"/>
+<circle cx="652.9" cy="311.2" r="3.0" data-c="0" data-p="24.39,28.34,"/>
+<circle cx="653.3" cy="310.7" r="3.0" data-c="0" data-p="24.34,28.34,"/>
+<circle cx="424.9" cy="205.6" r="3.0" data-c="6" data-p="24.49,29.99,27.00"/>
+<circle cx="654.5" cy="310.9" r="3.0" data-c="0" data-p="24.39,28.39,27.00"/>
+<circle cx="354.9" cy="320.4" r="3.0" data-c="1" data-p="24.19,29.99,27.00"/>
+<circle cx="357.4" cy="293.1" r="3.0" data-c="6" data-p="24.00,29.00,27.50"/>
+<circle cx="450.7" cy="302.3" r="3.0" data-c="6" data-p="24.00,28.50,27.00"/>
+<circle cx="651.8" cy="311.8" r="3.0" data-c="0" data-p="24.39,28.35,"/>
+<circle cx="398.1" cy="171.3" r="3.0" data-c="6" data-p="24.29,29.99,27.29"/>
+</g>
+<g class="capa-puntos" fill="#e0c224" fill-opacity="0.82">
+<circle cx="420.7" cy="201.0" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="208.3" cy="255.5" r="3.0" data-c="6" data-p="24.69,29.49,27.00"/>
+<circle cx="421.2" cy="200.3" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="356.1" cy="319.1" r="3.0" data-c="1" data-p="24.59,29.99,26.99"/>
+<circle cx="446.2" cy="344.8" r="3.0" data-c="6" data-p="24.99,29.59,26.99"/>
+<circle cx="422.5" cy="200.0" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="652.3" cy="311.6" r="3.0" data-c="0" data-p="24.54,28.42,27.00"/>
+<circle cx="410.4" cy="202.5" r="3.0" data-c="6" data-p="24.59,29.99,27.00"/>
+<circle cx="421.9" cy="199.8" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="424.9" cy="200.6" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="423.4" cy="198.4" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="423.0" cy="200.9" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="422.9" cy="202.6" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="423.5" cy="198.9" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="713.0" cy="313.5" r="3.0" data-c="6" data-p="25.39,29.38,28.27"/>
+<circle cx="708.8" cy="319.9" r="3.0" data-c="6" data-p="25.39,29.38,"/>
+<circle cx="354.6" cy="319.5" r="3.0" data-c="1" data-p="24.59,29.99,26.99"/>
+<circle cx="419.6" cy="199.4" r="3.0" data-c="2" data-p="24.59,29.99,26.99"/>
+<circle cx="700.0" cy="330.2" r="3.0" data-c="6" data-p="25.39,29.37,28.29"/>
+<circle cx="420.1" cy="201.4" r="3.0" data-c="2" data-p="24.59,29.99,26.99"/>
+<circle cx="445.7" cy="348.0" r="3.0" data-c="3" data-p="24.99,29.39,26.99"/>
+<circle cx="424.3" cy="199.9" r="3.0" data-c="2" data-p="24.59,29.99,"/>
+<circle cx="422.6" cy="200.1" r="3.0" data-c="2" data-p="24.59,29.99,27.00"/>
+<circle cx="354.3" cy="203.8" r="3.0" data-c="6" data-p="25.19,29.99,"/>
+<circle cx="352.8" cy="203.3" r="3.0" data-c="6" data-p="25.19,29.99,"/>
+<circle cx="356.2" cy="318.4" r="3.0" data-c="1" data-p="24.59,29.99,"/>
+<circle cx="476.7" cy="386.7" r="3.0" data-c="6" data-p="24.61,29.50,28.49"/>
+<circle cx="418.9" cy="201.0" r="3.0" data-c="2" data-p="24.69,29.99,27.00"/>
+<circle cx="218.5" cy="260.3" r="3.0" data-c="6" data-p="24.99,30.39,28.49"/>
+<circle cx="419.5" cy="198.7" r="3.0" data-c="2" data-p="24.59,29.99,26.99"/>
+<circle cx="419.6" cy="201.0" r="3.0" data-c="2" data-p="24.59,29.99,26.99"/>
+<circle cx="419.1" cy="201.0" r="3.0" data-c="2" data-p="24.99,29.99,"/>
+<circle cx="714.0" cy="307.8" r="3.0" data-c="20" data-p="25.39,29.37,28.27"/>
+<circle cx="278.2" cy="191.3" r="3.0" data-c="6" data-p="25.99,30.24,29.29"/>
+<circle cx="309.7" cy="149.5" r="3.0" data-c="6" data-p="24.79,,27.79"/>
+<circle cx="422.1" cy="201.5" r="3.0" data-c="2" data-p="24.50,29.80,"/>
+<circle cx="446.3" cy="347.9" r="3.0" data-c="3" data-p="24.99,29.29,26.99"/>
+<circle cx="315.4" cy="293.9" r="3.0" data-c="6" data-p="24.80,,27.95"/>
+</g>
+<g class="capa-puntos" fill="#64748b" fill-opacity="0.82">
+<circle cx="447.0" cy="346.2" r="3.0" data-c="3" data-p=",28.48,"/>
+<circle cx="652.4" cy="313.0" r="3.0" data-c="0" data-p=",,27.00"/>
+<circle cx="449.2" cy="348.8" r="3.0" data-c="3" data-p=",28.59,26.99"/>
+<circle cx="424.1" cy="200.6" r="3.0" data-c="2" data-p=",28.21,"/>
+<circle cx="424.7" cy="200.7" r="3.0" data-c="2" data-p=",29.49,"/>
+<circle cx="271.2" cy="225.6" r="3.0" data-c="6" data-p=",28.38,26.48"/>
+<circle cx="450.4" cy="349.4" r="3.0" data-c="3" data-p=",,26.95"/>
+<circle cx="415.6" cy="197.8" r="3.0" data-c="6" data-p=",28.50,"/>
+<circle cx="404.1" cy="149.2" r="3.0" data-c="6" data-p=",29.99,27.00"/>
+<circle cx="654.6" cy="312.8" r="3.0" data-c="0" data-p=",,27.00"/>
+<circle cx="652.9" cy="310.5" r="3.0" data-c="0" data-p=",,27.00"/>
+<circle cx="652.6" cy="311.7" r="3.0" data-c="0" data-p=",26.99,27.00"/>
+<circle cx="651.6" cy="311.7" r="3.0" data-c="0" data-p=",28.39,27.00"/>
+<circle cx="394.6" cy="290.8" r="3.0" data-c="6" data-p=",29.19,"/>
+<circle cx="265.8" cy="224.9" r="3.0" data-c="6" data-p=",30.50,27.00"/>
+<circle cx="448.7" cy="349.8" r="3.0" data-c="3" data-p=",28.79,26.95"/>
+<circle cx="356.9" cy="317.8" r="3.0" data-c="1" data-p=",29.49,"/>
+<circle cx="424.0" cy="198.7" r="3.0" data-c="2" data-p=",29.67,26.85"/>
+<circle cx="446.4" cy="329.0" r="3.0" data-c="6" data-p=",27.59,"/>
+<circle cx="447.1" cy="348.1" r="3.0" data-c="3" data-p=",29.19,"/>
+<circle cx="423.0" cy="200.0" r="3.0" data-c="2" data-p=",,27.00"/>
+<circle cx="447.2" cy="349.3" r="3.0" data-c="3" data-p=",27.89,"/>
+<circle cx="465.6" cy="357.0" r="3.0" data-c="7" data-p=",29.39,26.99"/>
+<circle cx="446.5" cy="347.9" r="3.0" data-c="3" data-p=",,26.99"/>
+<circle cx="654.7" cy="311.0" r="3.0" data-c="0" data-p=",,27.00"/>
+<circle cx="354.9" cy="320.2" r="3.0" data-c="1" data-p=",29.99,"/>
+<circle cx="445.8" cy="346.4" r="3.0" data-c="3" data-p=",27.99,"/>
+</g>
+</svg>
+        <div id="tooltip-mapa" class="tooltip-mapa" role="tooltip"></div>
+      </div>
+    </section>
+
+    <section class="bloque" aria-labelledby="sec-ciudades">
+      <div class="barra-tabla">
+        <h2 id="sec-ciudades" data-i18n="sec_ciudades">Comparativa por ciudad</h2>
+        <div class="tabs" role="tablist" data-i18n-aria="aria_tipo_comb" aria-label="Tipo de combustible">
+          <button type="button" class="btn btn-activo" role="tab" aria-selected="true" data-fuel="regular" data-i18n="tab_regular">Regular</button>
+          <button type="button" class="btn" role="tab" aria-selected="false" data-fuel="premium" data-i18n="tab_premium">Premium</button>
+          <button type="button" class="btn" role="tab" aria-selected="false" data-fuel="diesel" data-i18n="tab_diesel">Diésel</button>
+        </div>
+      </div>
+      <div class="tabla-envoltorio">
+        <table id="tabla-ciudades">
+          <thead>
+            <tr>
+              <th scope="col" aria-sort="none"><button type="button" class="btn-orden" data-col="ciudad"><span data-i18n="col_ciudad">Ciudad</span><span class="indicador-orden"></span></button></th>
+              <th scope="col" aria-sort="none"><button type="button" class="btn-orden" data-col="estado"><span data-i18n="col_estado">Estado</span><span class="indicador-orden"></span></button></th>
+              <th scope="col" class="num" aria-sort="none"><button type="button" class="btn-orden" data-col="estaciones"><span data-i18n="col_estaciones">Estaciones</span><span class="indicador-orden"></span></button></th>
+              <th scope="col" class="num" aria-sort="ascending"><button type="button" class="btn-orden" data-col="mediana"><span data-i18n="col_mediana">Mediana</span><span class="indicador-orden">▲</span></button></th>
+              <th scope="col" class="num" aria-sort="none"><button type="button" class="btn-orden" data-col="ric"><span data-i18n="col_ric">RIC (P25–P75)</span><span class="indicador-orden"></span></button></th>
+              <th scope="col" class="num" aria-sort="none"><button type="button" class="btn-orden" data-col="minimo"><span data-i18n="col_rango">Mín–Máx</span><span class="indicador-orden"></span></button></th>
+              <th scope="col" class="num" aria-sort="none"><button type="button" class="btn-orden" data-col="promedio"><span data-i18n="col_promedio">Promedio</span><span class="indicador-orden"></span></button></th>
+            </tr>
+          </thead>
+          <tbody id="cuerpo-ciudades">
+            <tr><td>Ciudad Juárez</td><td>Chihuahua</td><td class="num">4</td><td class="num"><strong>$19.29</strong></td><td class="num">$0.07 <span class="sub">($19.21–$19.29)</span></td><td class="num">$18.99–$19.29</td><td class="num">$19.21</td></tr>
+<tr><td>Reynosa</td><td>Tamaulipas</td><td class="num">2</td><td class="num"><strong>$20.64</strong></td><td class="num">$0.75 <span class="sub">($20.27–$21.02)</span></td><td class="num">$19.89–$21.39</td><td class="num">$20.64</td></tr>
+<tr><td>Mexicali</td><td>Baja California</td><td class="num">2</td><td class="num"><strong>$22.52</strong></td><td class="num">$0.38 <span class="sub">($22.33–$22.71)</span></td><td class="num">$22.14–$22.90</td><td class="num">$22.52</td></tr>
+<tr><td>Pachuca</td><td>Hidalgo</td><td class="num">1</td><td class="num"><strong>$23.09</strong></td><td class="num">$0.00 <span class="sub">($23.09–$23.09)</span></td><td class="num">$23.09–$23.09</td><td class="num">$23.09</td></tr>
+<tr><td>Puebla</td><td>Puebla</td><td class="num">3</td><td class="num"><strong>$23.30</strong></td><td class="num">$0.28 <span class="sub">($23.10–$23.38)</span></td><td class="num">$22.90–$23.45</td><td class="num">$23.22</td></tr>
+<tr><td>Aguascalientes</td><td>Aguascalientes</td><td class="num">1</td><td class="num"><strong>$23.49</strong></td><td class="num">$0.00 <span class="sub">($23.49–$23.49)</span></td><td class="num">$23.49–$23.49</td><td class="num">$23.49</td></tr>
+<tr><td>Durango</td><td>Durango</td><td class="num">1</td><td class="num"><strong>$23.68</strong></td><td class="num">$0.00 <span class="sub">($23.68–$23.68)</span></td><td class="num">$23.68–$23.68</td><td class="num">$23.68</td></tr>
+<tr><td>Morelia</td><td>Michoacán</td><td class="num">1</td><td class="num"><strong>$23.85</strong></td><td class="num">$0.00 <span class="sub">($23.85–$23.85)</span></td><td class="num">$23.85–$23.85</td><td class="num">$23.85</td></tr>
+<tr><td>Tijuana</td><td>Baja California</td><td class="num">2</td><td class="num"><strong>$23.94</strong></td><td class="num">$0.05 <span class="sub">($23.91–$23.96)</span></td><td class="num">$23.89–$23.99</td><td class="num">$23.94</td></tr>
+<tr><td>Campeche</td><td>Campeche</td><td class="num">1</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.00 <span class="sub">($23.99–$23.99)</span></td><td class="num">$23.99–$23.99</td><td class="num">$23.99</td></tr>
+<tr><td>Ciudad Victoria</td><td>Tamaulipas</td><td class="num">3</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.05 <span class="sub">($23.94–$23.99)</span></td><td class="num">$23.89–$23.99</td><td class="num">$23.96</td></tr>
+<tr><td>Ciudad de México</td><td>Ciudad de México</td><td class="num">42</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.03 <span class="sub">($23.96–$23.99)</span></td><td class="num">$22.59–$24.99</td><td class="num">$23.92</td></tr>
+<tr><td>Guadalajara</td><td>Jalisco</td><td class="num">48</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.01 <span class="sub">($23.98–$23.99)</span></td><td class="num">$23.29–$24.59</td><td class="num">$23.95</td></tr>
+<tr><td>Hermosillo</td><td>Sonora</td><td class="num">1</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.00 <span class="sub">($23.99–$23.99)</span></td><td class="num">$23.99–$23.99</td><td class="num">$23.99</td></tr>
+<tr><td>León</td><td>Guanajuato</td><td class="num">2</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.00 <span class="sub">($23.99–$23.99)</span></td><td class="num">$23.99–$23.99</td><td class="num">$23.99</td></tr>
+<tr><td>Monterrey</td><td>Nuevo León</td><td class="num">46</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.60 <span class="sub">($23.99–$24.59)</span></td><td class="num">$23.69–$24.99</td><td class="num">$24.23</td></tr>
+<tr><td>Querétaro</td><td>Querétaro</td><td class="num">3</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.20 <span class="sub">($23.99–$24.19)</span></td><td class="num">$23.99–$24.39</td><td class="num">$24.12</td></tr>
+<tr><td data-i18n="resto_del_pais">Resto del país</td><td>—</td><td class="num">63</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.30 <span class="sub">($23.99–$24.29)</span></td><td class="num">$20.99–$25.99</td><td class="num">$24.16</td></tr>
+<tr><td>Tuxtla Gutiérrez</td><td>Chiapas</td><td class="num">1</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.00 <span class="sub">($23.99–$23.99)</span></td><td class="num">$23.99–$23.99</td><td class="num">$23.99</td></tr>
+<tr><td>Zacatecas</td><td>Zacatecas</td><td class="num">1</td><td class="num"><strong>$23.99</strong></td><td class="num">$0.00 <span class="sub">($23.99–$23.99)</span></td><td class="num">$23.99–$23.99</td><td class="num">$23.99</td></tr>
+<tr><td>Mérida</td><td>Yucatán</td><td class="num">44</td><td class="num"><strong>$24.39</strong></td><td class="num">$0.39 <span class="sub">($24.00–$24.39)</span></td><td class="num">$22.99–$24.54</td><td class="num">$24.23</td></tr>
+<tr><td>Cancún</td><td>Quintana Roo</td><td class="num">1</td><td class="num"><strong>$25.39</strong></td><td class="num">$0.00 <span class="sub">($25.39–$25.39)</span></td><td class="num">$25.39–$25.39</td><td class="num">$25.39</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bloque" aria-labelledby="sec-calidad">
+      <h2 id="sec-calidad" data-i18n="sec_calidad">Calidad de datos del día</h2>
+      <div class="rejilla-calidad">
+        <div class="calidad-dato"><strong>300 / 300</strong><span data-i18n="cal_estaciones">Estaciones válidas</span></div>
+        <div class="calidad-dato"><strong>721 / 735</strong><span data-i18n="cal_precios">Precios válidos</span></div>
+        <div class="calidad-dato"><strong>0</strong><span data-i18n="cal_est_desc">Estaciones descartadas</span></div>
+        <div class="calidad-dato"><strong>14</strong><span data-i18n="cal_pre_desc">Precios descartados</span></div>
+      </div>
+      <div class="tabla-envoltorio">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="col_motivo">Motivo de descarte o ajuste</th>
+              <th scope="col" class="num" data-i18n="col_registros">Registros</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-i18n="mot_sin_ubicacion">Estaciones sin ubicación o coordenadas no numéricas</td><td class="num">0</td></tr>
+            <tr><td data-i18n="mot_coords_fuera">Estaciones con coordenadas fuera de México (lat 14–33, lon −119 a −86)</td><td class="num">0</td></tr>
+            <tr><td data-i18n="mot_est_dup">Estaciones con place_id duplicado (se conserva la última)</td><td class="num">0</td></tr>
+            <tr><td><span data-i18n="mot_sin_estacion">Precios sin estación válida en el catálogo</span> (5 IDs)</td><td class="num">12</td></tr>
+            <tr><td data-i18n="mot_precio_rango">Precios fuera del rango plausible (15–40 MXN/l)</td><td class="num">2</td></tr>
+            <tr><td data-i18n="mot_tipo">Registros con tipo de combustible desconocido</td><td class="num">0</td></tr>
+            <tr><td data-i18n="mot_pre_dup">Precios duplicados por estación y combustible (se conserva el último)</td><td class="num">0</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong data-i18n="aviso_no_oficial">Datos de la CRE; este sitio no es oficial.</strong>
+        <span data-i18n="fuente_texto">Fuente:</span>
+        <a href="https://publicacionexterna.azurewebsites.net/publicaciones/places" rel="noopener noreferrer">CRE (places)</a> ·
+        <a href="https://publicacionexterna.azurewebsites.net/publicaciones/prices" rel="noopener noreferrer">CRE (prices)</a> ·
+        <a href="https://github.com/Gaap72/gasolina-mx" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <div class="descargas">
+        <a href="resumen.json" download data-i18n="descargar_json">Descargar resumen.json</a>
+        <a href="historico.csv" download data-i18n="descargar_csv">Descargar historico.csv</a>
+      </div>
+    </footer>
+  </div>
+
+  <script id="datos-tablero" type="application/json">{"ciudadesPorTipo":{"regular":[{"fecha":"2026-12-24","ciudad":"Ciudad Juárez","tipo":"regular","estaciones":4,"minimo":18.99,"p25":19.215,"mediana":19.29,"p75":19.29,"maximo":19.29,"promedio":19.215,"estado":"Chihuahua","ric":0.075},{"fecha":"2026-12-24","ciudad":"Reynosa","tipo":"regular","estaciones":2,"minimo":19.89,"p25":20.265,"mediana":20.64,"p75":21.015,"maximo":21.39,"promedio":20.64,"estado":"Tamaulipas","ric":0.75},{"fecha":"2026-12-24","ciudad":"Mexicali","tipo":"regular","estaciones":2,"minimo":22.14,"p25":22.33,"mediana":22.52,"p75":22.71,"maximo":22.9,"promedio":22.52,"estado":"Baja California","ric":0.38},{"fecha":"2026-12-24","ciudad":"Pachuca","tipo":"regular","estaciones":1,"minimo":23.09,"p25":23.09,"mediana":23.09,"p75":23.09,"maximo":23.09,"promedio":23.09,"estado":"Hidalgo","ric":0.0},{"fecha":"2026-12-24","ciudad":"Puebla","tipo":"regular","estaciones":3,"minimo":22.9,"p25":23.1,"mediana":23.3,"p75":23.375,"maximo":23.45,"promedio":23.2167,"estado":"Puebla","ric":0.275},{"fecha":"2026-12-24","ciudad":"Aguascalientes","tipo":"regular","estaciones":1,"minimo":23.49,"p25":23.49,"mediana":23.49,"p75":23.49,"maximo":23.49,"promedio":23.49,"estado":"Aguascalientes","ric":0.0},{"fecha":"2026-12-24","ciudad":"Durango","tipo":"regular","estaciones":1,"minimo":23.68,"p25":23.68,"mediana":23.68,"p75":23.68,"maximo":23.68,"promedio":23.68,"estado":"Durango","ric":0.0},{"fecha":"2026-12-24","ciudad":"Morelia","tipo":"regular","estaciones":1,"minimo":23.85,"p25":23.85,"mediana":23.85,"p75":23.85,"maximo":23.85,"promedio":23.85,"estado":"Michoacán","ric":0.0},{"fecha":"2026-12-24","ciudad":"Tijuana","tipo":"regular","estaciones":2,"minimo":23.89,"p25":23.915,"mediana":23.94,"p75":23.965,"maximo":23.99,"promedio":23.94,"estado":"Baja California","ric":0.05},{"fecha":"2026-12-24","ciudad":"Campeche","tipo":"regular","estaciones":1,"minimo":23.99,"p25":23.99,"mediana":23.99,"p75":23.99,"maximo":23.99,"promedio":23.99,"estado":"Campeche","ric":0.0},{"fecha":"2026-12-24","ciudad":"Ciudad Victoria","tipo":"regular","estaciones":3,"minimo":23.89,"p25":23.94,"mediana":23.99,"p75":23.99,"maximo":23.99,"promedio":23.9567,"estado":"Tamaulipas","ric":0.05},{"fecha":"2026-12-24","ciudad":"Ciudad de México","tipo":"regular","estaciones":42,"minimo":22.59,"p25":23.96,"mediana":23.99,"p75":23.99,"maximo":24.99,"promedio":23.9171,"estado":"Ciudad de México","ric":0.03},{"fecha":"2026-12-24","ciudad":"Guadalajara","tipo":"regular","estaciones":48,"minimo":23.29,"p25":23.98,"mediana":23.99,"p75":23.99,"maximo":24.59,"promedio":23.9535,"estado":"Jalisco","ric":0.01},{"fecha":"2026-12-24","ciudad":"Hermosillo","tipo":"regular","estaciones":1,"minimo":23.99,"p25":23.99,"mediana":23.99,"p75":23.99,"maximo":23.99,"promedio":23.99,"estado":"Sonora","ric":0.0},{"fecha":"2026-12-24","ciudad":"León","tipo":"regular","estaciones":2,"minimo":23.99,"p25":23.99,"mediana":23.99,"p75":23.99,"maximo":23.99,"promedio":23.99,"estado":"Guanajuato","ric":0.0},{"fecha":"2026-12-24","ciudad":"Monterrey","tipo":"regular","estaciones":46,"minimo":23.69,"p25":23.99,"mediana":23.99,"p75":24.59,"maximo":24.99,"promedio":24.2254,"estado":"Nuevo León","ric":0.6},{"fecha":"2026-12-24","ciudad":"Querétaro","tipo":"regular","estaciones":3,"minimo":23.99,"p25":23.99,"mediana":23.99,"p75":24.19,"maximo":24.39,"promedio":24.1233,"estado":"Querétaro","ric":0.2},{"fecha":"2026-12-24","ciudad":"Resto del país","tipo":"regular","estaciones":63,"minimo":20.99,"p25":23.99,"mediana":23.99,"p75":24.29,"maximo":25.99,"promedio":24.16,"estado":"","ric":0.3},{"fecha":"2026-12-24","ciudad":"Tuxtla Gutiérrez","tipo":"regular","estaciones":1,"minimo":23.99,"p25":23.99,"mediana":23.99,"p75":23.99,"maximo":23.99,"promedio":23.99,"estado":"Chiapas","ric":0.0},{"fecha":"2026-12-24","ciudad":"Zacatecas","tipo":"regular","estaciones":1,"minimo":23.99,"p25":23.99,"mediana":23.99,"p75":23.99,"maximo":23.99,"promedio":23.99,"estado":"Zacatecas","ric":0.0},{"fecha":"2026-12-24","ciudad":"Mérida","tipo":"regular","estaciones":44,"minimo":22.99,"p25":23.9975,"mediana":24.39,"p75":24.39,"maximo":24.54,"promedio":24.2302,"estado":"Yucatán","ric":0.3925},{"fecha":"2026-12-24","ciudad":"Cancún","tipo":"regular","estaciones":1,"minimo":25.39,"p25":25.39,"mediana":25.39,"p75":25.39,"maximo":25.39,"promedio":25.39,"estado":"Quintana Roo","ric":0.0}],"premium":[{"fecha":"2026-12-24","ciudad":"Ciudad Juárez","tipo":"premium","estaciones":4,"minimo":23.49,"p25":23.49,"mediana":23.49,"p75":24.015,"maximo":25.59,"promedio":24.015,"estado":"Chihuahua","ric":0.525},{"fecha":"2026-12-24","ciudad":"Reynosa","tipo":"premium","estaciones":2,"minimo":24.79,"p25":24.84,"mediana":24.89,"p75":24.94,"maximo":24.99,"promedio":24.89,"estado":"Tamaulipas","ric":0.1},{"fecha":"2026-12-24","ciudad":"Pachuca","tipo":"premium","estaciones":1,"minimo":27.65,"p25":27.65,"mediana":27.65,"p75":27.65,"maximo":27.65,"promedio":27.65,"estado":"Hidalgo","ric":0.0},{"fecha":"2026-12-24","ciudad":"Mexicali","tipo":"premium","estaciones":2,"minimo":27.19,"p25":27.5175,"mediana":27.845,"p75":28.1725,"maximo":28.5,"promedio":27.845,"estado":"Baja California","ric":0.655},{"fecha":"2026-12-24","ciudad":"Campeche","tipo":"premium","estaciones":1,"minimo":27.99,"p25":27.99,"mediana":27.99,"p75":27.99,"maximo":27.99,"promedio":27.99,"estado":"Campeche","ric":0.0},{"fecha":"2026-12-24","ciudad":"Aguascalientes","tipo":"premium","estaciones":1,"minimo":28.09,"p25":28.09,"mediana":28.09,"p75":28.09,"maximo":28.09,"promedio":28.09,"estado":"Aguascalientes","ric":0.0},{"fecha":"2026-12-24","ciudad":"Puebla","tipo":"premium","estaciones":4,"minimo":27.98,"p25":28.1225,"mediana":28.29,"p75":28.655,"maximo":29.39,"promedio":28.4875,"estado":"Puebla","ric":0.5325},{"fecha":"2026-12-24","ciudad":"Mérida","tipo":"premium","estaciones":42,"minimo":26.99,"p25":28.14,"mediana":28.34,"p75":28.39,"maximo":28.49,"promedio":28.1624,"estado":"Yucatán","ric":0.25},{"fecha":"2026-12-24","ciudad":"Tuxtla Gutiérrez","tipo":"premium","estaciones":1,"minimo":28.38,"p25":28.38,"mediana":28.38,"p75":28.38,"maximo":28.38,"promedio":28.38,"estado":"Chiapas","ric":0.0},{"fecha":"2026-12-24","ciudad":"Ciudad Victoria","tipo":"premium","estaciones":3,"minimo":27.49,"p25":28.04,"mediana":28.59,"p75":29.275,"maximo":29.96,"promedio":28.68,"estado":"Tamaulipas","ric":1.235},{"fecha":"2026-12-24","ciudad":"Tijuana","tipo":"premium","estaciones":2,"minimo":27.99,"p25":28.365,"mediana":28.74,"p75":29.115,"maximo":29.49,"promedio":28.74,"estado":"Baja California","ric":0.75},{"fecha":"2026-12-24","ciudad":"Durango","tipo":"premium","estaciones":1,"minimo":28.8,"p25":28.8,"mediana":28.8,"p75":28.8,"maximo":28.8,"promedio":28.8,"estado":"Durango","ric":0.0},{"fecha":"2026-12-24","ciudad":"Querétaro","tipo":"premium","estaciones":3,"minimo":28.79,"p25":28.885,"mediana":28.98,"p75":29.035,"maximo":29.09,"promedio":28.9533,"estado":"Querétaro","ric":0.15},{"fecha":"2026-12-24","ciudad":"Ciudad de México","tipo":"premium","estaciones":41,"minimo":25.09,"p25":28.48,"mediana":28.99,"p75":29.29,"maximo":29.99,"promedio":28.808,"estado":"Ciudad de México","ric":0.81},{"fecha":"2026-12-24","ciudad":"Morelia","tipo":"premium","estaciones":1,"minimo":29.05,"p25":29.05,"mediana":29.05,"p75":29.05,"maximo":29.05,"promedio":29.05,"estado":"Michoacán","ric":0.0},{"fecha":"2026-12-24","ciudad":"Resto del país","tipo":"premium","estaciones":63,"minimo":24.1,"p25":28.425,"mediana":29.19,"p75":29.875,"maximo":30.5,"promedio":29.0184,"estado":"","ric":1.45},{"fecha":"2026-12-24","ciudad":"Zacatecas","tipo":"premium","estaciones":1,"minimo":29.25,"p25":29.25,"mediana":29.25,"p75":29.25,"maximo":29.25,"promedio":29.25,"estado":"Zacatecas","ric":0.0},{"fecha":"2026-12-24","ciudad":"Cancún","tipo":"premium","estaciones":1,"minimo":29.37,"p25":29.37,"mediana":29.37,"p75":29.37,"maximo":29.37,"promedio":29.37,"estado":"Quintana Roo","ric":0.0},{"fecha":"2026-12-24","ciudad":"Guadalajara","tipo":"premium","estaciones":48,"minimo":27.98,"p25":28.99,"mediana":29.67,"p75":29.99,"maximo":29.99,"promedio":29.5356,"estado":"Jalisco","ric":1.0},{"fecha":"2026-12-24","ciudad":"Hermosillo","tipo":"premium","estaciones":1,"minimo":29.69,"p25":29.69,"mediana":29.69,"p75":29.69,"maximo":29.69,"promedio":29.69,"estado":"Sonora","ric":0.0},{"fecha":"2026-12-24","ciudad":"León","tipo":"premium","estaciones":2,"minimo":29.99,"p25":29.99,"mediana":29.99,"p75":29.99,"maximo":29.99,"promedio":29.99,"estado":"Guanajuato","ric":0.0},{"fecha":"2026-12-24","ciudad":"Monterrey","tipo":"premium","estaciones":48,"minimo":27.99,"p25":29.89,"mediana":29.99,"p75":29.99,"maximo":29.99,"promedio":29.8142,"estado":"Nuevo León","ric":0.1}],"diesel":[{"fecha":"2026-12-24","ciudad":"Ciudad Juárez","tipo":"diesel","estaciones":2,"minimo":25.38,"p25":25.3825,"mediana":25.385,"p75":25.3875,"maximo":25.39,"promedio":25.385,"estado":"Chihuahua","ric":0.005},{"fecha":"2026-12-24","ciudad":"Mexicali","tipo":"diesel","estaciones":1,"minimo":25.39,"p25":25.39,"mediana":25.39,"p75":25.39,"maximo":25.39,"promedio":25.39,"estado":"Baja California","ric":0.0},{"fecha":"2026-12-24","ciudad":"Ciudad Victoria","tipo":"diesel","estaciones":1,"minimo":26.88,"p25":26.88,"mediana":26.88,"p75":26.88,"maximo":26.88,"promedio":26.88,"estado":"Tamaulipas","ric":0.0},{"fecha":"2026-12-24","ciudad":"Durango","tipo":"diesel","estaciones":1,"minimo":26.96,"p25":26.96,"mediana":26.96,"p75":26.96,"maximo":26.96,"promedio":26.96,"estado":"Durango","ric":0.0},{"fecha":"2026-12-24","ciudad":"Morelia","tipo":"diesel","estaciones":1,"minimo":26.98,"p25":26.98,"mediana":26.98,"p75":26.98,"maximo":26.98,"promedio":26.98,"estado":"Michoacán","ric":0.0},{"fecha":"2026-12-24","ciudad":"Querétaro","tipo":"diesel","estaciones":2,"minimo":26.98,"p25":26.9825,"mediana":26.985,"p75":26.9875,"maximo":26.99,"promedio":26.985,"estado":"Querétaro","ric":0.005},{"fecha":"2026-12-24","ciudad":"Ciudad de México","tipo":"diesel","estaciones":25,"minimo":25.39,"p25":26.99,"mediana":26.99,"p75":26.99,"maximo":27.19,"promedio":26.9212,"estado":"Ciudad de México","ric":0.0},{"fecha":"2026-12-24","ciudad":"Guadalajara","tipo":"diesel","estaciones":31,"minimo":26.98,"p25":26.99,"mediana":26.99,"p75":27.0,"maximo":27.0,"promedio":26.9929,"estado":"Jalisco","ric":0.01},{"fecha":"2026-12-24","ciudad":"Pachuca","tipo":"diesel","estaciones":1,"minimo":26.99,"p25":26.99,"mediana":26.99,"p75":26.99,"maximo":26.99,"promedio":26.99,"estado":"Hidalgo","ric":0.0},{"fecha":"2026-12-24","ciudad":"Puebla","tipo":"diesel","estaciones":3,"minimo":26.98,"p25":26.985,"mediana":26.99,"p75":26.99,"maximo":26.99,"promedio":26.9867,"estado":"Puebla","ric":0.005},{"fecha":"2026-12-24","ciudad":"León","tipo":"diesel","estaciones":2,"minimo":27.0,"p25":27.0,"mediana":27.0,"p75":27.0,"maximo":27.0,"promedio":27.0,"estado":"Guanajuato","ric":0.0},{"fecha":"2026-12-24","ciudad":"Monterrey","tipo":"diesel","estaciones":20,"minimo":26.85,"p25":26.9975,"mediana":27.0,"p75":27.0,"maximo":27.0,"promedio":26.9905,"estado":"Nuevo León","ric":0.0025},{"fecha":"2026-12-24","ciudad":"Mérida","tipo":"diesel","estaciones":28,"minimo":27.0,"p25":27.0,"mediana":27.0,"p75":27.0,"maximo":27.0,"promedio":27.0,"estado":"Yucatán","ric":0.0},{"fecha":"2026-12-24","ciudad":"Resto del país","tipo":"diesel","estaciones":54,"minimo":26.07,"p25":27.0,"mediana":27.0,"p75":27.0,"maximo":29.29,"promedio":27.1939,"estado":"","ric":0.0},{"fecha":"2026-12-24","ciudad":"Tuxtla Gutiérrez","tipo":"diesel","estaciones":1,"minimo":27.0,"p25":27.0,"mediana":27.0,"p75":27.0,"maximo":27.0,"promedio":27.0,"estado":"Chiapas","ric":0.0},{"fecha":"2026-12-24","ciudad":"Zacatecas","tipo":"diesel","estaciones":1,"minimo":27.0,"p25":27.0,"mediana":27.0,"p75":27.0,"maximo":27.0,"promedio":27.0,"estado":"Zacatecas","ric":0.0},{"fecha":"2026-12-24","ciudad":"Cancún","tipo":"diesel","estaciones":1,"minimo":28.27,"p25":28.27,"mediana":28.27,"p75":28.27,"maximo":28.27,"promedio":28.27,"estado":"Quintana Roo","ric":0.0}]},"ciudadesMapa":["Mérida","Guadalajara","Monterrey","Ciudad de México","Ciudad Juárez","Querétaro","Resto del país","Puebla","Ciudad Victoria","Morelia","Mexicali","Pachuca","Reynosa","Tijuana","Durango","Aguascalientes","León","Tuxtla Gutiérrez","Hermosillo","Zacatecas","Cancún","Campeche"],"restoDelPais":"Resto del país","rangoPrecios":"15–40 MXN/l","minEstacionesRanking":5}</script>
+  <script>
+    (function () {
+      "use strict";
+      const datos = JSON.parse(document.getElementById("datos-tablero").textContent);
+      const rangoTxt = datos.rangoPrecios;
+      const minRank = datos.minEstacionesRanking;
+      const traducciones = {
+        es: {
+          doc_titulo: "Gasolina MX — Precios de combustibles en México",
+          titulo: "Precios de gasolina en México",
+          subtitulo: "Medianas nacionales, comparativa por ciudad y control de calidad con datos abiertos de la CRE.",
+          fecha_corte: "Corte",
+          fecha_generacion: "Fecha de generación",
+          actualizado: "Actualizado",
+          merida: "Mérida",
+          tema_oscuro: "Modo oscuro",
+          tema_claro: "Modo claro",
+          aria_idioma: "Cambiar idioma",
+          aria_tema: "Cambiar tema",
+          aria_extremos: "Ciudades con precios extremos",
+          aria_leyenda_comb: "Leyenda de combustibles",
+          aria_leyenda_mapa: "Escala de precios del mapa",
+          aria_tipo_comb: "Tipo de combustible",
+          demo_titulo: "Modo demostración:",
+          demo_texto: "tablero generado con una muestra de 300 estaciones de la CRE hasta que el flujo automático publique el conjunto completo.",
+          sec_nacional: "Precio mediano nacional",
+          comb_regular: "Gasolina regular",
+          comb_premium: "Gasolina premium",
+          comb_diesel: "Diésel",
+          tab_regular: "Regular",
+          tab_premium: "Premium",
+          tab_diesel: "Diésel",
+          estaciones_min: "estaciones",
+          ric_corto: "RIC",
+          promedio: "Promedio",
+          cambio_1d: "vs día anterior",
+          cambio_30d: "vs hace 30 días",
+          sin_datos: "Sin datos",
+          mas_baratas: "Ciudades más baratas (regular)",
+          mas_caras: "Ciudades más caras (regular)",
+          nota_ranking: "Ciudades con al menos " + minRank + " estaciones.",
+          sin_ciudades_ranking: "Sin ciudades con al menos " + minRank + " estaciones.",
+          sec_historico: "Evolución histórica nacional",
+          svg_hist_titulo: "Evolución histórica del precio mediano nacional",
+          svg_hist_desc: "Serie temporal con {n} fecha(s) para gasolina regular, premium y diésel en pesos mexicanos por litro.",
+          svg_hist_sin_datos: "Sin datos históricos",
+          svg_hist_sin_datos_txt: "Sin datos históricos disponibles",
+          nota_un_dia: "Actualmente hay un único día en el histórico; la gráfica mostrará la tendencia conforme se acumulen las ejecuciones diarias.",
+          ver_tabla_historico: "Ver tabla de evolución histórica",
+          col_fecha: "Fecha",
+          sec_mapa: "Mapa de estaciones por precio de regular",
+          svg_mapa_titulo: "Mapa de estaciones de servicio en México",
+          svg_mapa_desc: "Distribución geográfica de {n} estaciones válidas coloreadas según el precio de gasolina regular.",
+          nota_mapa: "Cada punto representa una estación en sus coordenadas reportadas. Pasa el cursor sobre un punto para consultar ciudad y precios.",
+          ley_sin_precios_regular: "Sin precios regular",
+          ley_sin_regular: "Sin precio regular",
+          hemisferio_o: "O",
+          resto_del_pais: "Resto del país",
+          sec_ciudades: "Comparativa por ciudad",
+          sin_registros_comb: "Sin registros disponibles para este combustible.",
+          col_ciudad: "Ciudad",
+          col_estado: "Estado",
+          col_estaciones: "Estaciones",
+          col_mediana: "Mediana",
+          col_ric: "RIC (P25–P75)",
+          col_rango: "Mín–Máx",
+          col_promedio: "Promedio",
+          sec_calidad: "Calidad de datos del día",
+          cal_estaciones: "Estaciones válidas",
+          cal_precios: "Precios válidos",
+          cal_est_desc: "Estaciones descartadas",
+          cal_pre_desc: "Precios descartados",
+          col_motivo: "Motivo de descarte o ajuste",
+          col_registros: "Registros",
+          mot_sin_ubicacion: "Estaciones sin ubicación o coordenadas no numéricas",
+          mot_coords_fuera: "Estaciones con coordenadas fuera de México (lat 14–33, lon −119 a −86)",
+          mot_est_dup: "Estaciones con place_id duplicado (se conserva la última)",
+          mot_sin_estacion: "Precios sin estación válida en el catálogo",
+          mot_precio_rango: "Precios fuera del rango plausible (" + rangoTxt + ")",
+          mot_tipo: "Registros con tipo de combustible desconocido",
+          mot_pre_dup: "Precios duplicados por estación y combustible (se conserva el último)",
+          aviso_no_oficial: "Datos de la CRE; este sitio no es oficial.",
+          fuente_texto: "Fuente:",
+          descargar_json: "Descargar resumen.json",
+          descargar_csv: "Descargar historico.csv"
+        },
+        en: {
+          doc_titulo: "Gasolina MX — Fuel Prices in Mexico",
+          titulo: "Gasoline Prices in Mexico",
+          subtitulo: "National medians, city comparison, and data quality audit using CRE open data.",
+          fecha_corte: "Snapshot date",
+          fecha_generacion: "Generated on",
+          actualizado: "Updated",
+          merida: "Mérida",
+          tema_oscuro: "Dark mode",
+          tema_claro: "Light mode",
+          aria_idioma: "Switch language",
+          aria_tema: "Toggle theme",
+          aria_extremos: "Cities with extreme prices",
+          aria_leyenda_comb: "Fuel legend",
+          aria_leyenda_mapa: "Map price scale",
+          aria_tipo_comb: "Fuel type",
+          demo_titulo: "Demo mode:",
+          demo_texto: "dashboard generated with a sample of 300 CRE stations until the daily workflow publishes the full dataset.",
+          sec_nacional: "National median price",
+          comb_regular: "Regular gasoline",
+          comb_premium: "Premium gasoline",
+          comb_diesel: "Diesel",
+          tab_regular: "Regular",
+          tab_premium: "Premium",
+          tab_diesel: "Diesel",
+          estaciones_min: "stations",
+          ric_corto: "IQR",
+          promedio: "Mean",
+          cambio_1d: "vs previous day",
+          cambio_30d: "vs 30 days ago",
+          sin_datos: "No data",
+          mas_baratas: "Cheapest cities (regular)",
+          mas_caras: "Most expensive cities (regular)",
+          nota_ranking: "Cities with at least " + minRank + " stations.",
+          sin_ciudades_ranking: "No cities with at least " + minRank + " stations.",
+          sec_historico: "National historical trend",
+          svg_hist_titulo: "Historical trend of national median fuel prices",
+          svg_hist_desc: "Time series with {n} date(s) for regular gasoline, premium gasoline, and diesel in MXN per liter.",
+          svg_hist_sin_datos: "No historical data",
+          svg_hist_sin_datos_txt: "No historical data available",
+          nota_un_dia: "Only one day is currently in the history; the chart will show trends as daily runs accumulate.",
+          ver_tabla_historico: "View historical trend table",
+          col_fecha: "Date",
+          sec_mapa: "Station map by regular gasoline price",
+          svg_mapa_titulo: "Map of fuel stations in Mexico",
+          svg_mapa_desc: "Geographic distribution of {n} valid stations colored by regular gasoline price.",
+          nota_mapa: "Each dot represents a station at its reported coordinates. Hover over a dot to view city and prices.",
+          ley_sin_precios_regular: "No regular prices",
+          ley_sin_regular: "No regular price",
+          hemisferio_o: "W",
+          resto_del_pais: "Rest of country",
+          sec_ciudades: "Comparison by city",
+          sin_registros_comb: "No records available for this fuel type.",
+          col_ciudad: "City",
+          col_estado: "State",
+          col_estaciones: "Stations",
+          col_mediana: "Median",
+          col_ric: "IQR (P25–P75)",
+          col_rango: "Min–Max",
+          col_promedio: "Mean",
+          sec_calidad: "Daily data quality",
+          cal_estaciones: "Valid stations",
+          cal_precios: "Valid prices",
+          cal_est_desc: "Discarded stations",
+          cal_pre_desc: "Discarded prices",
+          col_motivo: "Discard or adjustment reason",
+          col_registros: "Records",
+          mot_sin_ubicacion: "Stations missing location or non-numeric coordinates",
+          mot_coords_fuera: "Stations with coordinates outside Mexico (lat 14–33, lon −119 to −86)",
+          mot_est_dup: "Stations with duplicate place_id (last entry kept)",
+          mot_sin_estacion: "Prices without a valid station in catalog",
+          mot_precio_rango: "Prices outside plausible range (" + rangoTxt + ")",
+          mot_tipo: "Records with unknown fuel type",
+          mot_pre_dup: "Duplicate prices per station and fuel (last entry kept)",
+          aviso_no_oficial: "Data from CRE; this site is not official.",
+          fuente_texto: "Source:",
+          descargar_json: "Download resumen.json",
+          descargar_csv: "Download historico.csv"
+        }
+      };
+
+      let idioma = "es";
+      let combustible = "regular";
+      let colOrden = "mediana";
+      let ascendente = true;
+
+      const raiz = document.documentElement;
+      const btnTema = document.getElementById("btn-tema");
+      const btnIdioma = document.getElementById("btn-idioma");
+
+      function nombreCiudad(nombre) {
+        if (nombre === datos.restoDelPais) {
+          return traducciones[idioma].resto_del_pais;
+        }
+        return nombre;
+      }
+
+      function etiquetaCombustible(tipo) {
+        return traducciones[idioma]["tab_" + tipo] || tipo;
+      }
+
+      function aplicarTema(oscuro) {
+        raiz.setAttribute("data-tema", oscuro ? "oscuro" : "claro");
+        const clave = oscuro ? "tema_claro" : "tema_oscuro";
+        btnTema.setAttribute("data-i18n", clave);
+        btnTema.textContent = traducciones[idioma][clave];
+      }
+
+      const prefiereOscuro = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      aplicarTema(prefiereOscuro);
+
+      btnTema.addEventListener("click", function () {
+        aplicarTema(raiz.getAttribute("data-tema") !== "oscuro");
+      });
+
+      function aplicarIdioma(nuevo) {
+        idioma = nuevo;
+        raiz.lang = idioma;
+        btnIdioma.textContent = idioma === "es" ? "EN" : "ES";
+        const dic = traducciones[idioma];
+        document.title = dic.doc_titulo;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const clave = el.getAttribute("data-i18n");
+          if (dic[clave]) el.textContent = dic[clave];
+        });
+        document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+          const clave = el.getAttribute("data-i18n-aria");
+          if (dic[clave]) el.setAttribute("aria-label", dic[clave]);
+        });
+        document.querySelectorAll("[data-i18n-tpl]").forEach(function (el) {
+          const clave = el.getAttribute("data-i18n-tpl");
+          if (dic[clave]) {
+            el.textContent = dic[clave].replace("{n}", el.getAttribute("data-n") || "0");
+          }
+        });
+        document.querySelectorAll("[data-lon]").forEach(function (el) {
+          el.textContent = el.getAttribute("data-lon") + "°" + dic.hemisferio_o;
+        });
+        document.querySelectorAll("[data-punto-tipo]").forEach(function (el) {
+          const tipo = el.getAttribute("data-punto-tipo");
+          const val = el.getAttribute("data-punto-val");
+          el.textContent = etiquetaCombustible(tipo) + ": $" + val;
+        });
+        document.querySelectorAll("[data-hist-tipo]").forEach(function (el) {
+          const tipo = el.getAttribute("data-hist-tipo");
+          const fecha = el.getAttribute("data-hist-fecha");
+          const val = el.getAttribute("data-hist-val");
+          el.textContent = etiquetaCombustible(tipo) + " · " + fecha + ": $" + val + " MXN/l";
+        });
+        renderTabla();
+      }
+
+      btnIdioma.addEventListener("click", function () {
+        aplicarIdioma(idioma === "es" ? "en" : "es");
+      });
+
+      function escaparTexto(txt) {
+        const div = document.createElement("div");
+        div.textContent = txt;
+        return div.innerHTML;
+      }
+
+      function renderTabla() {
+        const cuerpo = document.getElementById("cuerpo-ciudades");
+        const lista = (datos.ciudadesPorTipo[combustible] || []).slice();
+        lista.sort(function (a, b) {
+          const va = colOrden === "ciudad" ? nombreCiudad(a.ciudad) : a[colOrden];
+          const vb = colOrden === "ciudad" ? nombreCiudad(b.ciudad) : b[colOrden];
+          let cmp = 0;
+          if (typeof va === "string" || typeof vb === "string") {
+            cmp = String(va || "").localeCompare(String(vb || ""), idioma);
+          } else {
+            cmp = Number(va) - Number(vb);
+          }
+          return ascendente ? cmp : -cmp;
+        });
+
+        if (!lista.length) {
+          cuerpo.innerHTML =
+            '<tr><td colspan="7" class="texto-vacio">' +
+            escaparTexto(traducciones[idioma].sin_registros_comb) +
+            "</td></tr>";
+          return;
+        }
+
+        cuerpo.innerHTML = lista.map(function (item) {
+          const ciudad = escaparTexto(nombreCiudad(item.ciudad));
+          const estado = escaparTexto(item.estado || "—");
+          return (
+            "<tr>" +
+            "<td>" + ciudad + "</td>" +
+            "<td>" + estado + "</td>" +
+            '<td class="num">' + item.estaciones + "</td>" +
+            '<td class="num"><strong>$' + Number(item.mediana).toFixed(2) + "</strong></td>" +
+            '<td class="num">$' + Number(item.ric).toFixed(2) + ' <span class="sub">($' +
+              Number(item.p25).toFixed(2) + "–$" + Number(item.p75).toFixed(2) + ")</span></td>" +
+            '<td class="num">$' + Number(item.minimo).toFixed(2) + "–$" + Number(item.maximo).toFixed(2) + "</td>" +
+            '<td class="num">$' + Number(item.promedio).toFixed(2) + "</td>" +
+            "</tr>"
+          );
+        }).join("");
+
+        document.querySelectorAll("#tabla-ciudades th").forEach(function (th) {
+          const btn = th.querySelector(".btn-orden");
+          if (!btn) return;
+          const ind = btn.querySelector(".indicador-orden");
+          if (btn.dataset.col === colOrden) {
+            th.setAttribute("aria-sort", ascendente ? "ascending" : "descending");
+            ind.textContent = ascendente ? "▲" : "▼";
+          } else {
+            th.setAttribute("aria-sort", "none");
+            ind.textContent = "";
+          }
+        });
+      }
+
+      document.querySelectorAll("[data-fuel]").forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          combustible = tab.dataset.fuel;
+          document.querySelectorAll("[data-fuel]").forEach(function (otro) {
+            const activo = otro === tab;
+            otro.classList.toggle("btn-activo", activo);
+            otro.setAttribute("aria-selected", String(activo));
+          });
+          renderTabla();
+        });
+      });
+
+      document.querySelectorAll(".btn-orden").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const nuevaCol = btn.dataset.col;
+          if (colOrden === nuevaCol) {
+            ascendente = !ascendente;
+          } else {
+            colOrden = nuevaCol;
+            ascendente = nuevaCol === "ciudad" || nuevaCol === "estado" || nuevaCol === "mediana";
+          }
+          renderTabla();
+        });
+      });
+
+      // Tooltip interactivo para los puntos del mapa SVG (solo ciudad y precios, traducible)
+      const mapa = document.getElementById("mapa-svg");
+      const tooltip = document.getElementById("tooltip-mapa");
+      if (mapa && tooltip) {
+        mapa.addEventListener("pointermove", function (ev) {
+          const objetivo = ev.target;
+          if (objetivo && objetivo.tagName && objetivo.tagName.toLowerCase() === "circle" && objetivo.hasAttribute("data-c")) {
+            const idxCiudad = Number(objetivo.getAttribute("data-c"));
+            const ciudad = nombreCiudad(datos.ciudadesMapa[idxCiudad] || "");
+            const partesPrecio = (objetivo.getAttribute("data-p") || "").split(",");
+            const textos = [];
+            if (partesPrecio[0]) textos.push(etiquetaCombustible("regular") + " $" + partesPrecio[0]);
+            if (partesPrecio[1]) textos.push(etiquetaCombustible("premium") + " $" + partesPrecio[1]);
+            if (partesPrecio[2]) textos.push(etiquetaCombustible("diesel") + " $" + partesPrecio[2]);
+            tooltip.textContent = ciudad + " — " + textos.join(" · ");
+            tooltip.style.display = "block";
+            tooltip.style.left = Math.min(window.innerWidth - 330, ev.clientX + 12) + "px";
+            tooltip.style.top = Math.max(10, ev.clientY - 36) + "px";
+          } else {
+            tooltip.style.display = "none";
+          }
+        });
+        mapa.addEventListener("pointerleave", function () {
+          tooltip.style.display = "none";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
